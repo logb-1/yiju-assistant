@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.exe binary
+*.joblib binary
+*.csv -text
