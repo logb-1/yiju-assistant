@@ -1,0 +1,365 @@
+﻿强化符文ID,名称,等级,描述,is_legend,英雄强化类型,羁绊ID,羁绊类型,图标
+1002,存心失利,2,在输掉你的战斗环节之后，获得2金币和一次免费的商店刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/calculatedloss2.png
+1003,花到上头,2,你不再获得利息，但会在每个玩家对战回合开始时获得3金币。立刻获得3金币。  利息是你每储存10金币时获得的额外金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hyperroll2.png
+1006,装备百宝袋 I,1,获得1件随机成装。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/itemgrabbag1.png
+1007,潘朵拉的装备 I,1,回合开始时：你备战席上的装备会随机变化。  获得1件随机基础装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora1.png
+1008,打捞桶,2,立刻获得1件随机成装，并在8个玩家对战回合之后提供1个基础装备。出售弈子会将其携带的成装拆分成基础装备(冠冕系装备和纹章除外)。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/salvage2.png
+1011,清晰头脑,2,如果在一个玩家对战回合结束时你的备战席没有任何英雄，则获得3经验。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/clearmind2.png
+1021,部分飞升,1,在战斗开始12秒后，你的队伍获得20%伤害增幅。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ascension1.png
+1022,星界赐福 I,1,你的队伍获得12%全能汲取。溢出的治疗量会转化为护盾，最高可达到200护盾值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/celestialblessing1.png
+1023,应急护甲 I,1,没有携带任何装备的弈子们获得30护甲和魔法抗性。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/makeshift1.png
+1068,秘法帮派,1,获得1个秘法手套,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bandthieves1.png
+1093,休眠锻炉,1,在8个玩家对战后，获得1个【神器锻造器】。  这个锻造器提供4个选项。神器是可以提供独特效果的强力装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/longtimecrafting1.png
+1134,嘀个痛快！ I,1,获得10次免费刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rollingfordays1.png
+1147,后期专家,1,在你到达9级时，提供27金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/lategamespecialist1.png
+1148,潘朵拉的备战席,1,在每个回合开始时，处在备战席最右侧3个栏位的弈子变为随机的同费用弈子。获得1金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora_sbench1.png
+1158,节外生枝,1,获得1个随机【纹章】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/branchingout1.png
+1478,游神的盟友,1,即刻获得1个随机的2费弈子。在你每次升级时，再次获得一个相同弈子。（弈子：？？？）,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/caretakerschosenlegend1.png
+1479,一，二，三,1,获得2个1费弈子、1个2费弈子和1个3费弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/onetwothree1.png
+1625,别再错过,1,获得每个1费弈子各1个。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/missedconnections1.png
+1634,治疗法球 I,1,在一名敌人倒下时，相距最近的那个己方弈子获得250治疗效果。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/healingorbs1.png
+1646,团队建设,1,获得1个【次级英雄复制器】。在5个玩家对战回合后获得另一个。  这个物品允许你能复制一个3费或以下的弈子。  剩余回合数：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/buildinganarmy1.png
+1650,一，二，五！,1,获得1个随机的基础装备、2金币、和1个随机的5费弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/onetwofive1.png
+1701,黑铁资产,1,获得1个【基础装备锻造器】和3金币。  这个锻造器提供4个选项。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ironassets1.png
+1712,不拘一格,1,你在选秀回合中总能自由移动。获得5金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/youngandwildandfree1.png
+1713,对冲基金,3,你的最大利息提升至10。获得22金币。  利息是你每储存10金币时获得的额外金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/richgetricher3.png
+1714,银汤匙,1,获得10经验值。 ,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverspoon1.png
+1715,知识下载 I,1,获得20点经验。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/knowledgedownload1.png
+1718,基础装备自助餐,1,每当你将要获得一个基础装备时，转而获得1个【基础装备锻造器】。获得1个随机的基础装备。  这个锻造器提供4个选项。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thecustomerisalwaysright1.png
+1789,有用之材 I,1,未携带装备的弈子们在倒下时有45%几率掉落1金币。  金币掉落数量：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goodforsomething1.png
+2007,潘朵拉的装备 II,2,回合开始时：你备战席上的装备会随机变化。  获得2件随机基础装备与1金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora2.png
+2008,打捞桶+,2,立刻获得1件随机成装，并在4个玩家对战回合之后提供1个基础装备。出售弈子会将其携带的成装拆分成基础装备(冠冕系装备和纹章除外)。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/salvage2.png
+2018,源计划植入,2,你的弈子们只要携带了1件装备，就会获得100生命值和15%物理加成。获得1把【暴风大剑】,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cybernetic2.png
+2021,飞升,2,在战斗开始12秒后，你的队伍获得35%伤害增幅。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/finalascension2.png
+2022,星界赐福 II,2,你的队伍获得18%全能汲取。溢出的治疗量会转化为护盾，最高可达到400护盾值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/celestialblessing2.png
+2023,应急护甲 II,2,没有携带任何装备的弈子们获得55护甲和魔法抗性。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/makeshift2.png
+2069,嘀嘀街区,2,每回合获得1次免费的商店刷新。获得2金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/trade2.png
+2110,源计划上行链路,2,你的弈子们只要携带了1件装备，就会获得100生命值和2.0法力回复。获得1个【女神之泪】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cyberneticuplink2.png
+2127,变形重组器,1,你棋盘上的弈子永久变形为一个比自身高1费的随机弈子（最高5费）。获得2个【装备拆卸器】和3次刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/recombobulator1.png
+2128,珠光莲花 I,2,己方获得15%暴击几率和【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/jeweledlotus2.png
+2133,好事成双 II,2,如果你恰好登场了相同英雄的2个弈子，那么他们都会获得30%物理加成和法术加成、30护甲和魔法抗性。当你将弈子升至3星时，获得该英雄的1个2星弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/doubletrouble2.png
+2184,大百宝袋,2,获得3件随机基础装备、2金币和1个【装备重铸器】。  【装备重铸器】允许你将任一装备随机成另一件装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/grabbag2.png
+2185,阿福的百宝袋,3,获得1个【金铲铲】、3件随机基础装备和5金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/urfsgrabbag33.png
+2189,纷乱头脑,2,即刻获得4个随机的1费弈子。如果玩家对战回合结束时你的备战席已满，提供3经验。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/dizzy2.png
+2276,幸运手套,3,【秘法手套】总会为你的弈子们提供推荐装备。获得2个【拳套】与4金币,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/luckygloves3.png
+2294,生日礼物,3,在你每次升级时提供1个2星弈子和1金币。这个弈子的费用位阶是你的等级减4(最大值：5费)。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/treasuretrove3.png
+2478,游神的眷顾,2,在你达到5级、6级、7级和8级时获得1个【基础装备锻造器】。  这个锻造器提供4个选项。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/caretakerschosenlegend2.png
+2634,治疗法球 II,2,在一名敌人倒下时，相距最近的那个己方弈子获得575治疗效果。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/healingorbs2.png
+2705,成吨的属性！,2,你的弈子们获得44生命值、4%物理加成、4%法术加成、4护甲、4魔抗、4%攻击速度和4法力值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/tonsofstats2.png
+2715,知识下载 II,2,获得30点经验。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/knowledgedownload2.png
+2804,英勇福袋,2,获得2个【次级英雄复制器】和6金币。  这个物品允许你能复制一个3费或以下的弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heroicgrabbag2.png
+2896,新纪元,2,现在以及每个阶段开始时，获得4经验值和3次免费刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/epoch2.png
+2917,物尽其用,2,获得3金币。每个玩家对战回合结束时，如果你的备战席没有任何装备(消耗品除外)，则获得2经验值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slammin2.png
+3007,潘朵拉的装备 III,3,回合开始时：你备战席上的装备会随机变化。  获得1件随机光明武器。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora3.png
+3008,升级咯！,3,即刻获得8经验值。在你购买经验值的时候，免费获得额外的2经验值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/levelup3.png
+3022,星界赐福 III,3,你的队伍获得25%全能汲取。溢出的治疗量会转化为护盾，最高可达到1000护盾值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/celestialblessing3.png
+3065,棱彩门票,3,每当你的商店刷新时，你都有45%几率获得1次免费刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goldenticket3.png
+3068,秘法帮派 II,3,获得2个【秘法手套】，在5个玩家对战回合后，获得额外1个。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bandthieves3.png
+3069,嘀嘀街区加强版,2,每回合获得1次免费的商店刷新。获得8金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/trade2.png
+3093,便携锻炉,2,从4件神器中选出1件。  神器是可以提供独特效果的强力装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/portableforge2.png
+3128,珠光莲花 II,3,己方获得25%暴击几率、10%暴击伤害和【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/jeweledlotus3.png
+3132,光明圣物,3,从5件光明武器中选出1件。获得1个【装备拆卸器】。  光明武器是各个成装的超级加强版。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/radiantrelics3.png
+3137,金蛋,3,获得1个大金蛋，需要11个回合来孵化，在孵化时提供大量战利品。赢下玩家对战回合后会使孵化倒计时加快1个额外的回合。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thegoldenegg3.png
+3158,耐心学习,2,在与玩家的战斗后，如果你赢了则获得2经验，如果你输了则获得3经验。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/learningfromexperience2.png
+3269,诅咒冠冕,3,提供+2最大队伍规模，但你在输掉一场玩家对战回合后会承受2倍的玩家伤害。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cursedcrown3.png
+3270,活体锻炉,3,立刻以及之后的每10个玩家对战回合后获得1个【神器锻造器】。  神器是可以提供独特效果的强力装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/livingforge3.png
+3276,幸运手套+,3,【秘法手套】总会为你的弈子们提供推荐装备。即刻获得2个【拳套】，然后在4场玩家对战后获得另一个。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/luckygloves3.png
+3486,珍藏财宝III,3,立刻以及接下来的6个回合开始时，获得1件随机基础装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/buriedtreasureslegend3.png
+3627,交给运气,3,获得1个【光明秘法手套】。每回合装备2件随机的临时光明武器。  光明武器是各个成装的超级加强版。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rollthedice3.png
+3705,成吨的属性！,3,你的弈子们获得88生命值、8%物理加成、8%法术加成、8护甲、8魔抗、8%攻击速度和8法力值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/tonsofstats3.png
+3804,英勇福袋+,2,获得2个【次级英雄复制器】和8金币。  这个物品允许你能复制一个3费或以下的弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heroicgrabbag2.png
+3851,混沌召唤,3,获得一个强大的随机奖励。(52金币，58经验值，1件成装锻造器和金蛋，36次免费刷新，3件幸运装备推荐器和1件装备拆卸器，金铲铲和金锅锅和2件基础装备锻造器，光明版幸运装备宝箱和8金币和1件装备拆卸器，3个秘法手套和1个拆卸器，6件不同的基础装备，带1件光明装备、神器装备、成装的魔像),0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/calltochaos3.png
+3852,来个好伙计！,3,获得1个随机3星1费弈子和9金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/constructacompanion3.png
+3896,新纪元+,2,现在以及每个阶段开始时，获得8经验值和3次免费刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/epoch2.png
+3917,物尽其用+,2,立刻获得4金币和10经验值。每个玩家对战回合结束时，如果你的备战席没有任何装备(消耗品除外)，则获得2经验值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slammin2.png
+4007,潘朵拉的装备 II+,2,回合开始时：你备战席上的装备会随机变化。  获得2件随机基础装备与4金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora2.png
+4069,大买特买,3,在你升级时，获得相当于你等级数+1的免费商店刷新次数。获得7金币。 ,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/trade3.png
+4158,节外生枝+,1,获得1个随机【纹章】和1个【装备重铸器】。  【装备重铸器】允许你将任一装备随机成另一件装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/branchingout1.png
+4804,英勇福袋++,2,获得2个【次级英雄复制器】和14金币。  这个物品允许你能复制一个3费或以下的弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heroicgrabbag2.png
+5007,潘朵拉的装备 II++,2,回合开始时：你备战席上的装备会随机变化。  获得2件随机基础装备与6金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora2.png
+10004,进攻宣告,1,将你的连胜数设为4。获得4金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/calledshot1.png
+10011,耐心是一种美德,1,立刻获得5次刷新。每回合，如果你在上一回合未购买任何弈子，则会获得1次免费刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/patienceisavirtue1.png
+10048,核心位的觉悟,1,在战斗开始时处在最前排中心的那个己方弈子获得15%伤害增幅和25%最大生命值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/findyourcenter1.png
+10196,弑君突刺,1,在赢得玩家对战回合后，获得1金币。如果该玩家的生命值高于你，则获得6金币作为替代。即刻获得1金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kingslayer1.png
+10214,精心打造,1,每当你合成一件成装时，获得2次刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/craftedcrafting1.png
+10236,假人化,1,失去你场上和备战席上的所有弈子。获得1个【训练假人】，其生命值为失去所有弈子的75%总生命值。这个假人每阶段获得1150生命值。获得1个非坦克的2星2费弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/dummify1.png
+10252,腐蚀,1,前两排的敌方弈子们每2秒损失3护甲和魔抗。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/corrosion1.png
+10253,玻璃大炮 I,1,在后排开始战斗的己方弈子，在战斗开始时的生命值为80%，但会获得16%的伤害增幅。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/glasscannon1.png
+10494,白银命运,1,获得1个随机白银阶强化符文和2金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny1.png
+10495,人生切片,1,每个阶段两次，获得一个随机弈子。它的费用会在每个阶段提升。这个效果会在收到1个5费弈子后结束。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/sliceoflife1.png
+10559,轻量魔法投掷,1,投掷一个骰子。根据总点数获得奖励。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slightlymagicroll1.png
+10571,锻造挚友,1,你购买的下个1费弈子变为3星。获得5金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/constructacompanion1.png
+10573,拳击课程,1,战斗开始时，前排每有1个己方弈子，你的队伍获得30生命值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boxinglessons1.png
+10574,集中火力,1,你的队伍获得10%物理加成。每5秒，额外获得4%。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/marcsman1.png
+10579,战时补给：巨人腰带,1,获得1个【巨人腰带】。在你的队伍承受75000伤害后，额外获得2个。  已承受的伤害：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/extrabuckles1.png
+10581,战时补给：女神之泪,1,获得1个【女神之泪】。在你的队伍消耗7000法力值后，额外获得2个。  已消耗的法力值：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/griefofthegreatgoddess1.png
+10582,战时补给：暴风大剑,1,获得1个【暴风大剑】。在你的队伍造成65000物理伤害后，额外获得2个。  已造成的伤害：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/carveapath1.png
+10583,战时补给：反曲之弓,1,获得1个【反曲之弓】。在你的队伍攻击1000次后，额外获得2个。  攻击次数：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/recurvewrecker1.png
+10586,博弈开启,1,获得1个随机2星2费弈子和1金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kickstart1.png
+10587,高塔,1,获得1个拥有额外生命值(随阶段提升)的巨大训练假人。每4秒，电击距离最近的3个敌人，造成5%最大生命值的真实伤害。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thetower1.png
+10614,手气不错,1,获得12金币，随后掷一枚硬币，如果是正面，再获得4金币。  结果：正面朝上！结果：反面朝上！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/feelinglucky1.png
+10615,拥抱 I,1,战斗开始时：弈子为其他邻格弈子提供7护甲和魔法抗性。此效果可叠加。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/grouphugi1.png
+10616,拥抱 II,2,战斗开始时：弈子为其他邻格弈子提供10护甲和魔法抗性。此效果可叠加。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/grouphugii2.png
+10629,杖之工匠,1,获得1个由【无用大棒】合成的随机成装。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rodsmith1.png
+10630,剑之工匠,1,获得1个由【暴风大剑】合成的随机成装。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/swordsmith1.png
+10631,小小福袋,1,提供2件随机基础装备,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/smallgrabbag1.png
+10632,双子守护神,1,如果你的第一排有且只有2个弈子，为他们提供100额外生命值、35护甲和35魔抗。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/twinguardians1.png
+10707,远征,1,每个回合开始时，损失备战席最右侧栏位的弈子。当你通过这种方式损失的弈子总价值达到33金币时，获得强力奖励。立刻获得1个3费弈子。(当前：0),0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/expedition1.png
+10708,电火花 I,1,友军每受到4次攻击，会对附近的敌人造成25~80(基于当前阶段)魔法伤害(1秒冷却)。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/electrocharging1.png
+10731,扩展包,2,获得价值12金币的随机弈子。(保证至少一个3费弈子！)  (每个弈子都有小几率拥有全息效果！),0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boosterpack2.png
+10750,纵深 I,1,每有1名拥有相同特质/职业的友军，这些弈子们就会获得1.0%物理加成、1.0%法术加成、1.0护甲和1.0魔法抗性。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/verticality1.png
+10751,弈子配送,1,获得3个2费弈子。在6个回合后，再获得3个。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/champdelivery1.png
+10752,弈子配送+,1,获得3个3费弈子。在6个回合后，再获得3个。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/champdelivery1.png
+10753,弈子配送++,1,获得3个4费弈子。在6个回合后，再获得3个。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/champdelivery1.png
+10754,高瞻远瞩,1,你失去20玩家生命值，但在5个玩家对战回合后，获得3个4费弈子和5金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/futurefocused1.png
+10755,资本利得 I,1,储存相当于你获得利息的金币。在3-3回合，获得相当于你100%已储存金币的金币。立刻获得1金币。  即将到来的金币：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/capitalgains1.png
+10756,连败连胜才能连鸡,1,你现在赢得或输掉对战后，增加的连胜或连败数翻倍。获得2金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rapidstreaker1.png
+10795,属性叠属性,1,立刻以及每过5个回合，获得2个提升属性的消耗品。  剩余回合数:0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/statsonstats1.png
+10797,盲盒,1,获得1个随机黄金阶强化符文，但会失去5金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer1.png
+10798,盲盒,1,获得1个随机黄金阶强化符文，但会失去8金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer1.png
+10799,盲盒,1,获得1个随机黄金阶强化符文，但会失去14金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer1.png
+10810,暴击符文,1,获得8金币。你的队伍获得1%暴击几率。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/critquintessence1.png
+10813,带之工匠 I,1,获得1件由【巨人腰带】合成的随机成装。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beltsmith1.png
+10815,齿痕,1,获得1个【伊莉丝】。你最强大的那个【伊莉丝】成为一个魔法刺客，且可以噬咬敌人1次。她在获得击杀后，可以再次噬咬低生命值的敌人。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bitemarks1.png
+10816,我又蹦又唱,1,获得1个【莉莉娅】。你最强大的那个【莉莉娅】成为一个魔法战士，围绕着棋盘蹦蹦跳跳，并造成可叠加的持续魔法伤害。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/dancinnprancin1.png
+10817,狂斧渐强音,1,获得1个【奥拉夫】。你最强大的那个【奥拉夫】成为一个远程物理射手。他的技能现在是单体目标技能，每次施放都会使该技能变得更强。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/axecrescendo1.png
+10818,爆梗重拳,1,获得1个【瑟提】。你最强大的那个【瑟提】成为一个物理战士。他现在可以出拳处决敌人，并将其揍飞。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/punchline1.png
+10823,战斗机编队,1,你的战士和刺客移动得更快，并获得10%攻击速度。当生命值低于50%时，这些加成翻倍。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/fighterflight1.png
+10825,跟上节奏,1,在赢得玩家对战后，获得1次免费商店刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/keepingtempo1.png
+10826,世界巡演,1,每过7场玩家对战，获得1个【成装锻造器】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/worldtour1.png
+10830,他是电 他是光,1,获得1个【凯南】。你最强大的那个【凯南】成为一个魔法刺客。他在获得击杀后，会永久增加其技能的真实伤害。  额外真实伤害：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heselectric1.png
+10835,奇异二重奏,1,战斗开始时，你独立成对的友军获得3%伤害减免和5%伤害增幅。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/duet1.png
+10836,法师学徒,1,获得一个【女神之泪】。进行3场对玩家战斗后，获得一个【无用大棒】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/casterapprentice1.png
+10837,战士学徒,1,获得一个【拳套】。进行3场对玩家战斗后，获得一个【锁子甲】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/fighterapprentice1.png
+10838,射手学徒,1,获得一个【反曲之弓】。进行3场对玩家战斗后，获得一个【暴风大剑】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/marksmanapprentice1.png
+10839,坦克学徒,1,获得一个【巨人腰带】。进行3场对玩家战斗后，获得一个【负极斗篷】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/tankapprentice1.png
+10846,四分之三拍,1,立刻获得3金币、3玩家生命值和3次刷新，并在4个回合后获得1个随机3费弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/34time1.png
+10847,四分之四拍,1,立刻获得4金币、4玩家生命值和4次刷新，并在4个回合后获得1个随机4费弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/44time1.png
+10857,蘑菇大礼包,1,获得6个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。  蘑菇有小概率变成巨型蘑菇，提供双倍战利品,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bundleoshrooms1.png
+10859,作弊码,1,立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。  作弊码：[4#18028#10859#227],0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cheatcode1.png
+10860,重聚演出,1,获得总价值10金币且拥有同一羁绊的弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/reunionshowiii1.png
+10862,爆点 I,1,战斗开始12秒后，你的队伍治疗12%最大生命值，并且敌人受到相当于8%最大生命值的真实伤害。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thedrop1.png
+20002,闪若金鳞,2,开启一个武器库并选择一个生成金币的神器，并获得1个【装备拆卸器】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/allthatshimmers2.png
+20009,投资+,3,获得26金币。在每个回合开始时，在50金币之上，每拥有10金币就会获得1次永久的刷新(最多80金币)。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/invested3.png
+20013,挖角,2,每回合，获得你在上一场战斗中首先击败的那个弈子的一个1星版本。当你通过这种方式获得的弈子总价值达到21金币时，获得1个【秘法手套】。  (已转化：0/21金币) 若该弈子你未解锁，则将其转化为金币,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pilfer2.png
+20015,反响,2,在3件基础装备中选择1件。在接下来的2回合，获得1件该基础装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/replication2.png
+20021,值得等待,2,获得1个随机的1费弈子。每回合开始时都会获得该弈子的又一个1星版本，持续至本局游戏结束。（弈子：？？？）,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/worththewait2.png
+20041,双排,2,获得2个随机的5费弈子和2件相同的随机基础装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/douqueue2.png
+20141,专属定制,2,获得1个【幸运装备宝箱】和1个【装备拆卸器】和7金币。  对1个弈子使用【幸运装备宝箱】，即可从1个推荐装备武器库中进行选择！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/exclusivecustomization2.png
+20205,魔法投掷,2,投掷3个骰子，根据总点数获得奖励。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/amagicalroll2.png
+20208,征战之路,2,获得一个2星2费弈子。造成80玩家伤害后，获得一个装有高费弈子和装备的宝箱。 (当前：0),0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/warpath2.png
+20216,不侦察，不变阵,2,参与玩家对战回合后，弈子无法再回到备战席或出售。在玩家对战回合后，你的队伍获得1%生命值、1.0%物理加成和法术加成。  当前：0%【生命上限】，0.0%【物理加成】【法术加成】,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/noscoutnopivot2.png
+20217,投资策略 I,2,获得3金币。你每获得1利息，己方弈子们的最大生命值就永久提高8。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/investmentstrategy2.png
+20224,强化之能量,1,你的下一个强化符文的位阶提高一阶。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/powerup1.png
+20225,金色炊具,2,在每回合开始时，所有持有【金锅锅】或【金铲铲】装备的己方弈子都会给最近的弈子提供70永久生命值。获得1个【金锅锅】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cookingpot2.png
+20253,玻璃大炮 II,2,在最后一排开始战斗的弈子，在战斗开始时的生命值为80%，但会获得25%的伤害增幅。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/glasscannon2.png
+20471,泪流成河,2,获得1个【女神之泪】。你的队伍获得1法力回复。对战开始12秒后，该数值提升至3。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/crymeariver2.png
+20477,黄金命运,2,获得1个随机黄金阶强化符文和3金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny2.png
+20478,黄金命运+,2,获得1个随机黄金阶强化符文和5金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny2.png
+20480,砍价高手,2,你无法选择你的选秀奖励。每次选秀回合获得额外的6玩家生命值和8金币。 当你没有选择一个选秀奖励时，你会被给予一个未被选择的弈子和其携带的装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hardbargain2.png
+20489,应急护盾,2,你的队伍获得10护甲和魔法抗性。在生命值降至50%以下时，这个加成提升至40，持续到战斗结束。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/plotarmor2.png
+20494,白银命运+,1,获得1个随机白银阶强化符文和4金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny1.png
+20496,独自升级,2,在接下来的5个战斗回合，你的小队规模为1，但你登场的那个弈子拥有巨幅提升过的各属性。该弈子的每次击败都会使你获得1经验。在此之后，获得2件基础装备。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/sololeveling2.png
+20498,时间跳跃,2,在接下来的3个回合中禁用你的商店。然后获得32经验值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/timeskip2.png
+20502,更要命的帽子,3,获得1个【班克斯的魔法帽】。【班克斯的魔法帽】提供1法力回复，并且它的携带者每参与击败一次，它就会永久获得1%法术加成。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deadliercaps3.png
+20503,更要命的战刃,3,获得1个【锐利之刃】。【锐利之刃】的携带者每参与1次击败，【锐利之刃】永久获得1%物理加成。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deadlierblades3.png
+20575,救赎盔甲,2,获得1个【振奋盔甲】。每5秒，【振奋盔甲】会治疗1格内的己方弈子8%已损失生命值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/spiritofredemption2.png
+20577,承诺之护,2,获得1个【圣盾使的誓约】。【圣盾使的誓约】为其携带者提供自所有来源的15%额外法力值与提供175点最大生命值上限。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/promisedprotection2.png
+20578,心之钢,2,获得1个【坚定之心】。【坚定之心】的携带者每存活10秒，【坚定之心】就会额外获得18永久最大生命值。 已获得：0永久最大生命值,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/healthygains2.png
+20584,高级贷款+,2,获得33金币。你的下一个强化符文阶位降低一级。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/advancedloanplus2.png
+20586,炽天使之拥,2,获得1个【大天使之杖】。如果【大天使之杖】的携带者拥有110%或以上的法术加成，【大天使之杖】还会为其额外提供2法力回复。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/seraphimsstaff2.png
+20593,单身板甲,2,获得1个【石像鬼石板甲】。战斗开始时：携带了【石像鬼石板甲】并且独自站一排的那些己方弈子获得17%最大生命值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/soloplate2.png
+20612,三相庇护,2,立刻获得5金币。在阶段3-7，获得1个【三相之力】。【三相之力】为同一排的己方弈子们提供一个15%生命值护盾。  2023【怪兽来袭】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/infinityprotection2.png
+20613,认知过载,2,获得11金币、1个2星1费弈子、1个2费弈子、2个3费弈子、1经验值和1次商店刷新次数。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cognitiveoverload2.png
+20614,手气不错+,1,获得18金币，随后掷一枚硬币，如果是正面，再获得6金币。  结果：正面朝上！结果：反面朝上！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/feelinglucky1.png
+20616,利落保镖,2,己方弈子们获得15护甲和魔法抗性，每次玩家升级会提升该加成2。  2022【双城之战】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bodyguardstraining2.png
+20619,双城赢家,2,在战斗环节开始8秒后，晕眩所有敌方弈子1.5秒。在战斗18秒后，重复该效果。  2024云顶之弈澳门公开赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/arcaneviktory2.png
+20624,生日聚会,2,获得1个随机2星2费弈子。在6级时，获得1件【随机散件】。在9级时，获得1个随机2星5费弈子。  2024【画中灵】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/birthdayreunion2.png
+20625,宝宝学院,2,你的队伍获得3%物理加成和法术加成。每场玩家对战回合结束后，该加成提升1%。1费弈子们获得双倍该加成。 物理加成和法术加成：3% 2023云顶之弈拉斯维加斯公开赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/earlylearning2.png
+20626,8级嘀干的传说,2,在你到达8级时，获得20次商店刷新。  2023【符文大陆传说】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/epicrolldown2.png
+20628,三幻神,2,获得1个随机纹章。你的3费弈子和携带着【纹章】的已方弈子获得150生命值和12%攻击速度。  《光明与黑暗》赛季-2021,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/legionofthrees2.png
+20629,杖之工匠,2,获得1个由【无用大棒】合成的随机成装，1回合后再获得1件。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rodsmith2.png
+20630,剑之工匠,2,获得1个由【暴风大剑】合成的随机成装，1回合后再获得1件。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/swordsmith2.png
+20633,蔓延之根,2,获得1个随机纹章。3回合后再获得1个随机纹章,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/spreadingroots2.png
+20642,摇钱树,3,立刻并在剩余游戏时间内每回合获得7金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/money-monsoon3.png
+20643,绝境反击,3,每损失1玩家生命值，你的队伍获得4生命值和0.4%攻击速度。  生命值加成：0 攻击速度加成：0.0%,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/comebackstory3.png
+20649,挑战者的优雅,2,在战斗环节开始时，友军们会获得30%攻击速度，持续4秒。在参与击败后，友军们向他们的下一个目标冲刺，并再次获得此加成。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/combatgrace2.png
+20651,金霖龙,2,获得1个【大亨之铠】。携带【大亨之铠】的弈子占用2个弈子栏位，但获得600生命值和15%伤害减免。  【大亨之铠】提供金币，以及战斗力。 2022【巨龙之境】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thegoldendragon2.png
+20654,获得21金币,2,获得21金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/windfall2.png
+20661,后期收益,2,每个玩家战斗回合开始时，获得2经验值。你的5费弈子们获得12%生命值和12%攻击速度  2025【赛博之城】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/lategamescaling2.png
+20673,纺织魔法,2,获得1件随机基础装备。你的小队每消耗2200法力值，就会提供1个额外基础装备(装备获得进度0/3)。  已消耗的法力值：0/2200,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/wovenmagicthevidalion2.png
+20674,水乳交融,3,获得1个随机纹章和1个【成装锻造器】。与该纹章有同一特质/职业的己方弈子们获得30%攻击速度。  2025【双城之战2】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/westicktogeter3.png
+20675,一波带走俩,2,获得1个【鬼索的狂暴之刃】。当2名玩家淘汰后，获得40金币。  2021【命运之轮】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/speedydoublekill2.png
+20681,蔓延之根+,2,获得2个随机纹章和2金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/spreadingroots2.png
+20701,贪财,2,立刻获得7金币，然后在每个阶段开始时获得7金币。拾取金币会令你的小小英雄变大。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/moneyhungry2.png
+20708,电火花 II,2,友军每受到4次攻击，会对附近的敌人造成55~110(基于当前阶段)魔法伤害(1秒冷却)。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/electrocharging2.png
+20721,黄金赌约,3,获得2金币，并抛一枚硬币。如果硬币正面朝上，获得1个光明版幸运装备宝箱。如果硬币反面朝上，获得2个成装锻造器。  结果：正面朝上！结果：反面朝上！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goldengamble3.png
+20722,黄金赌约+,3,获得3金币，并抛一枚硬币。如果硬币正面朝上，获得1个光明版幸运装备宝箱。如果硬币反面朝上，获得2个成装锻造器。  结果：正面朝上！结果：反面朝上！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goldengamble3.png
+20723,黄金赌约++,3,获得6金币，并抛一枚硬币。如果硬币正面朝上，获得1个光明版幸运装备宝箱。如果硬币反面朝上，获得2个成装锻造器。  结果：正面朝上！结果：反面朝上！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goldengamble3.png
+20731,扩展包+,2,获得价值18金币的随机弈子。(保证至少一个4费弈子！)  (每个弈子都有小几率拥有全息效果！),0,0,0,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boosterpack2.png
+20742,四之力,2,获得1个随机4费弈子。该弈子每携带1件装备，你的队伍获得120生命值。  弈子:[]。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/fourcing2.png
+20750,纵深 II,2,每有1名拥有相同特质/职业的友军，这些弈子们就会获得2.0%物理加成、2.0%法术加成、2.0护甲和2.0魔法抗性。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/verticality2.png
+20755,资本利得 II,2,储存相当于你获得利息的金币。在3-3回合，获得相当于你125%已储存金币的金币。立刻获得3金币。  即将到来的金币：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/capitalgains2.png
+20758,等待得值,2,你首次将1个弈子升至3星时，在剩余游戏时间内的每回合都会获得1个其1星复制体。将与该弈子相同的弈子再次升至3星时，提供额外的1星复制体。获得1个【次级英雄复制器】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/weighttheworth22.png
+20759,顶尖构筑,2,获得10次免费商店刷新。当你到达9级时，获得3次免费商店刷新和1个【英雄复制器】。  2020【银河战争】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/maxbuild2.png
+20783,是我，宝贝！,2,棋盘的右下角出现1个【冠军格】。在其中的弈子获得15%伤害增幅和15%攻击速度，并且其每参与5次击杀就会掉落1金币。  2026【英雄联盟传奇】全球总决赛  金币数量：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/itsmebaby2.png
+20787,稀有珍藏,2,你的棋盘上每有1个不同的可解锁弈子，你的队伍就会获得40生命值和3%攻击速度。  当前加成:0生命值和0%攻击速度。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rarecollection2.png
+20788,刷新.exe,2,每阶段开始时(以及当前阶段)，获得2次免费刷新，你每拥有250来自【高能流行】的【热度】，还会再获得1次。获得1个2星【吉格斯】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rerollsexe2.png
+20789,彻夜摇滚,2,【摇滚恶魔】弈子获得10%物理加成和法术加成。【地狱偶像】每存活2秒，他们还会再获得1%该加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rockallnite2.png
+20790,后排蓝图,2,获得1个3费非坦克弈子，以及一个与其最后列出特质/职业相匹配的纹章。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/backlineblueprint2.png
+20791,前线地基,2,获得1个2星1费坦克弈子，以及一个与其最后列出特质/职业相匹配的纹章。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/frontlinefoundation2.png
+20792,寄灭绝于偶像,2,【摇滚恶魔】弈子或【地狱偶像】每参与2次击杀，就会为【地狱偶像】永久提供15生命值、2%物理加成和法术加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。  当前属性： 生命值：0 物理加成和法术加成：0%,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/blindbox2.png
+20793,声浪高涨，心跳合拍！,2,【离子火花】弈子每合计消耗650法力值，所有【离子火花】弈子就会获得持续6秒的相当于10%最大生命值的护盾值。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。,0,0,0,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ourheartsaligned2.png
+20794,化痛苦为激情,3,处于A面时，你每收集30【珠光贵气】，【真实伤害】弈子就会获得1%攻击速度和10生命值。处于B面时，输掉战斗后获得3金币。 获得1个【凯南】、1个【奇亚娜】和1个【赛娜】。  已收集【珠光贵气】：0，攻击速度：0%，生命值：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/painintopassion3.png
+20795,属性叠属性 II,2,立刻以及每过5个回合，获得3个提升属性的消耗品。  剩余回合数:0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/statsonstats2.png
+20796,盔甲架,2,获得1个【训练假人】，其携带着1个总能刷新出坦克装备的【秘法手套】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/armorstand2.png
+20797,盲盒 II,2,获得1个随机棱彩阶强化符文，但会失去8金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer2.png
+20798,盲盒 II,2,获得1个随机棱彩阶强化符文，但会失去12金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer2.png
+20799,舞蹈派对,2,当你赢得战斗时，每有1个存活的弈子，就会有5%几率掉落1金币。每登场1个【编舞师】，该几率还会再提升15%。获得2个【编舞师】。  当前几率：0%,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/danceparty2.png
+20800,千刀万剐,2,在【迅击鼓手】攻击250次和1000次后，都会获得1个【成装锻造器】和7金币。获得1个【吉格斯】和1个【芸阿娜】。  已攻击次数：0。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbyathousandcuts2.png
+20801,各绽异彩，光芒万丈,2,你的【离子火花】弈子获得5%物理加成和法术加成，每收到粉丝们赠送的50份【礼物】，该加成就会永久提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。  已收到礼物:0 当前加成0% ,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/foreverburningbrighter2.png
+20802,夜空正被点亮,2,每3秒，生命值最高的3个敌人会受到相当于5%最大生命值的魔法伤害。你每登场1个【离子火花】弈子，该伤害还会再提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。  当前伤害：5% ,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/lightupthesky2.png
+20803,风暴聚集,2,每次通过【五杀乐队】羁绊处决1个敌人时，你的【五杀乐队】弈子都会永久获得6生命值。获得1个【奥拉夫】、1个【纳尔】和1个【卡尔萨斯】。  生命值：0,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/gatheringstorm2.png
+20804,乐队之战,2,如果你拥有2及以上的已激活乐队，你的队伍获得18%物理加成和法术加成。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/battleofthebands2.png
+20805,洗耳恭听,2,你的【爵士乐】弈子从【爵士乐】羁绊中获得的生命值和伤害增幅提升220%。获得1个【卢锡安】和1个【加里奥】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/digonthis2.png
+20806,巨星能量,2,当你将1个【K/DA】弈子升至2星时，免费获得1个【K/DA】弈子。获得1个【莉莉娅】和1个【妮蔻】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/starpower2.png
+20807,叫嚣着狂乱的极致,2,战斗开始时，你最强大的2个且身上的装备件数未达到3的【K/DA】弈子获得1件临时的推荐装备和30生命值。获得1个【妮蔻】和1个【莉莉娅】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/runningwild2.png
+20808,赶海,3,在每场玩家对战后，被【海之歌】乐器强化的每个不同的【海之歌】弈子都有几率发掘一些战利品！获得1个【塔里克】、1个【佐伊】和1个【雷克顿】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/unearthedtreasure3.png
+20809,在剧院中永生,2,最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/immortalizedintheater2.png
+20810,暴击符文+,1,获得14金币。你的队伍获得1%暴击几率。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/critquintessence1.png
+20813,带之工匠 II,2,立刻获得1件由【巨人腰带】合成的随机成装，并在1个回合后再获得1件。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beltsmith2.png
+20814,举高点，提伯斯！我看不到舞台,2,获得1个【安妮】并解锁【提伯斯】。你最强大的那个【安妮】成为一个魔法术师，在战斗开始时会跳到你最强大的那个【提伯斯】身上。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/annieaugment2.png
+20819,救生员值班中,2,获得1个【雷克顿】。你最强大的那个【雷克顿】成为一个物理战士。他在战斗开始时会惬意地晒着日光浴，但当1名友军陷入危险时会跳入战场。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/lifeguardonduty2.png
+20823,战斗机编队 II,2,你的战士和刺客移动得更快，并获得18%攻击速度。当生命值低于50%时，这些加成翻倍。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/fighterflight2.png
+20824,志存高远,2,你接下来2次购买1个独特可解锁5费弈子时，获得该弈子的1件推荐装备与7金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/aimhigh2.png
+20827,浓缩咖啡,2,获得1个【反曲之弓】。你的队伍获得10%攻击速度。战斗开始12秒后，该加成提升至30%。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/espresso2.png
+20831,股东大会,2,获得2个额外的【经纪人格】。位于【经纪人格】内的【经纪人】获得10%最大生命值和额外的50%格子加成。在4个回合后，获得1个【蕾欧娜】，1个【艾克】和1个【玛尔扎哈】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/stakeholdermanagement2.png
+20833,悬枪济世,2,获得1个【海克斯科技枪刃】。你的【海克斯科技枪刃】现在治疗友军时会以75%效能治疗第二个目标。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/armedandgenerous2.png
+20834,冲进舞池,2,你和你的对手的前2排变为舞池，友军每在舞池中停留1秒，就会获得2.5%物理加成和法术加成。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/submittothepit2.png
+20835,奇异二重奏 II,2,战斗开始时，你独立成对的友军获得5%伤害减免和8%伤害增幅。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/duet2.png
+20840,获得28金币,2,获得28金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/windfall2.png
+20841,丶掷骰犭王人灬,2,【非主流】击杀敌人时有几率掉落战利品，且该几率会基于暴击几率提升。战利品的价值也可以触发暴击，从而提供更多的奖励。获得1个【奇亚娜】。已赚取价值:0金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/highrolling2.png
+20842,一枝独秀,2,你【心之钢】的【本命】额外获得150%所有已激活的【心之钢】加成。提供1个【瑟提】、1个【凯隐】和1个【伊泽瑞尔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bigsolo2.png
+20845,小分队,2,当你登场3个或更少的【心之钢】弈子时，将其加成提升140%。获得1个【瑟提】和1个【伊泽瑞尔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/smallsquad2.png
+20849,皮纳塔,2,获得1个携带着3个【巨人腰带】的【训练假人】。你的【训练假人】每受到700伤害，就会掉落1金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/armorstand2.png
+20850,基克的先驱,2,获得1个【基克的先驱】，该装备能提供33%攻击速度给携带者和同一排2格内的友军。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/renamezekesherald2.png
+20851,能量圣杯,2,获得1个【能量圣杯】，该装备能提供25%法术加成和1法力回复给携带者和同一排2格内的友军。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/renamechaliceofpower2.png
+20852,兰顿之兆,2,获得1个【兰顿之兆】，该装备能提供40护甲和魔法抗性给携带者和1格内的友军。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/randuinsimmovableobject2.png
+20855,四喜临门,2,开启一个由2星4费弈子组成的商店。你只能购买其中一个。获得16金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goodfourtune2.png
+20856,弈子空投,2,获得3个2费弈子。在5个回合后，再获得3个。每次空投后，下次空投需等待的回合数和提供的弈子数量都会增加1。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/championairdrop2.png
+20857,蘑菇大礼包 II,2,获得11个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。  蘑菇有小概率变成巨型蘑菇，提供双倍战利品,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bundleoshrooms2.png
+20859,作弊码 II,2,立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。  作弊码：[4#18028#20859#227],0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cheatcode2.png
+20860,重聚演出 II,2,获得总价值16金币且拥有同一羁绊的弈子。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/reunionshowiii2.png
+20861,假人祭品,2,获得1个拥有60%伤害减免的【训练假人】。在它存活时，你的弈子受到的所有伤害都会转移给该假人。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/omelas2.png
+20862,爆点 II,2,战斗开始12秒后，你的队伍治疗16%最大生命值，并且敌人受到相当于12%最大生命值的真实伤害。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thedrop2.png
+20863,兹若特传送门,2,获得1个【兹若特传送门】，该装备能召唤1个大型虚灵。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/zzrotportal2.png
+20866,水乳交融,3,获得1个随机纹章和1个【成装锻造器】。与该纹章有同一特质/职业的己方弈子们获得25%攻击速度。  2025【双城之战2】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/westicktogeter3.png
+30002,闪若金鳞+,2,开启一个武器库并选择一个生成金币的神器。获得1个【装备拆卸器】和4金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/allthatshimmers2.png
+30009,投资++,3,获得45金币。在每个回合开始时，在50金币之上，每拥有10金币就会获得1次永久的刷新(最多80金币)。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/invested3.png
+30021,值得等待 II,3,获得一个随机2费弈子的2个1星版本。每回合开始时都会获得该弈子的一个1星版本，持续至本局游戏结束。（弈子：？？？）,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/worththewait3.png
+30028,上进心,3,购买经验的费用降低1。每当你升级时，获得2生命值和2次免费刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/upwardmobility3.png
+30034,大而有力,3,你的队伍体型变大，获得225生命值和10%最大生命值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/giantandmighty3.png
+30045,金鳞精粹,3,获得1个【投机者之刃】。在6个玩家对战回合后，获得1个【大亨之铠】。这些装备会在提供战斗力的同时给予金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/shimmerscaleessence3.png
+30180,腰带溢流,3,获得4个【巨人腰带】。你的【巨人腰带】提供+85额外生命值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beltoverflow3.png
+30181,法杖溢流,3,获得4个【无用大棒】。你的【无用大棒】提供+5%攻击速度。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/wandoverflow3.png
+30182,大剑溢流,3,获得4个【暴风大剑】。你的【暴风大剑】提供+4%攻击速度。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bladeoverflow3.png
+30186,1个霸符，2个霸符,3,获得1个【红霸符】、1个【蓝霸符】和1个【英雄复制器】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/onebufftwobuff3.png
+30187,锅铲厨房,3,获得1个随机纹章。在3个回合后，获得1个【金锅铲冠冕】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/tacticianskitchen3.png
+30205,意料之中的意外,3,现在以及下2个阶段开始时，投掷3个骰子。根据总点数获得各种奖励。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/addictedtorolling3.png
+30217,投资策略 II,3,获得6金币。你每获得1利息，己方弈子们的最大生命值就永久提高10。你的最大利息增加2。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/investmentstrategy3.png
+30491,棱彩命运,3,获得1个随机的棱彩阶强化符文和2金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny3.png
+30494,白银命运++,1,获得1个随机白银阶强化符文和7金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny1.png
+30521,坚守防线,3,战斗开始时，你的前排每有一名己方弈子，后两排的己方弈子就会获得11%法术加成和11%物理加成。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/holdtheline3.png
+30571,挑个好伙计！,2,你购买的下个1费弈子变为3星。获得2金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/constructacompanion2.png
+30584,高级贷款,2,获得24金币。你的下一个强化符文阶位降低一级。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/advancedloan2.png
+30599,灵魂唤醒,3,战斗开始时：你的队伍每秒获得1.5%物理加成和法术加成，持续10秒。在最大层数时，造成10%额外真实伤害。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/awakenedsoul3.png
+30613,正义报复,3,获得2个【正义之手】。装备【正义之手】的友方额外获得15%暴击几率与【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/retribution3.png
+30617,男爵幻域,3,获得一件随机坦克装备。在战斗开始8秒后，你的弈子们会在战斗环节的剩余时间里每秒获得4%额外物理加成和法术加成，持续至战斗环节结束。  2025云顶之弈巴黎公开赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thebaronslair3.png
+30627,神力天铸,3,获得1件随机神器。当你降至35生命值时，额外获得1件随机神器、1件随机成装、以及3件随机基础装备。  2023【强音争霸】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/forgedinstrength3.png
+30634,纹章树,3,获得3个随机纹章和2金币,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thetraittree3.png
+30637,可大可小,3,获得1个【金制拆卸器】和4个随机基础装备与4金币。  【金制拆卸器】是一个拥有无限使用次数的【装备拆卸器】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/minmax3.png
+30655,棱彩命运+,3,获得1个随机的棱彩阶强化符文和7金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny3.png
+30656,贸易中心,3,立刻获得16次免费商店刷新，并在剩余游戏时间内每回合获得3次免费商店刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/trade3.png
+30665,甜点,3,获得1个【神器锻造器】。弈子每携带1个装备，你的队伍就获得16生命值。  已获得的生命值：0  2024【魔法大乱斗】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/sweettreats3.png
+30668,厨神阿福,2,获得1个【金铲铲】。携带了【金铲铲】或【金锅锅】系装备的弈子们获得20%攻击速度和3法力回复。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ultrarapidfire2.png
+30678,秘法帮派 II+,3,获得2个【秘法手套】。在5场玩家对战回合后，获得另一个。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bandthieves3.png
+30679,秘法帮派 II++,3,获得2个【秘法手套】。在3场玩家对战回合后，获得另一个。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bandthieves3.png
+30680,奢侈品订购,3,获得1个包裹，包含1个5费弈子、1个2星1费弈子和5金币。  在接下来的2个阶段开始时，再次获得该包裹。（弈子：？？？）,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/luxurysubscription3.png
+30701,贪财+,2,立刻获得13金币，然后在每个阶段开始时获得7金币。拾取金币会令你的小小英雄变大。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/moneyhungry2.png
+30731,扩展包++,2,获得价值26金币的随机弈子。(保证至少一个5费弈子！)  (每个弈子都有小几率拥有全息效果！),0,0,0,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boosterpack2.png
+30747,基础装备大冒险,3,获得1件随机基础装备和1金币。下7次你赢得玩家对战回合时，获得1件不同的随机基础装备。在此之后，获得1金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/componentquest3.png
+30749,拼盘天梯,3,获得1个随机纹章。在1场玩家对战回合中登场2个非唯一特质/职业后，获得1个奖励。此后提高获得奖励所需的特质/职业数，以及奖励的规模。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/traitladder3.png
+30750,纵深 III,3,每有1名拥有相同特质/职业的友军，这些弈子们就会获得3.5%物理加成、3.5%法术加成、3.0护甲和3.0魔法抗性。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/verticality3.png
+30757,锻造器套娃,3,获得1个【神器锻造器】。在你开启它之后，获得1个【基础装备锻造器】。开启这个【基础装备锻造器】后，又获得6金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/nestinganvils3.png
+30774,弈子套娃,3,当1个弈子在战斗中阵亡后，召唤1个降低1星的复制体，其生命值只有60%。获得3次免费刷新。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/nestingdolls3.png
+30786,我欲成仙,3,获得1个【霞】，1个【朔极之矛】和10金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/theimmortaljourney3.png
+30787,稀有珍藏,2,你的棋盘上每有1个不同的可解锁弈子，你的队伍就会获得40生命值和3%攻击速度。  当前加成:0生命值和0%攻击速度。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rarecollection2.png
+30789,彻夜摇滚,2,【摇滚恶魔】弈子获得10%物理加成和法术加成。【地狱偶像】每存活2秒，他们还会再获得1%该加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rockallnite2.png
+30792,硬性承诺,3,获得1个随机纹章。立刻以及每阶段开始时，获得该特质/职业的1个1星弈子，且该弈子的费用相当于当前阶段数(最多为5)，并获得3金币。（纹章特质/职业：？？？）,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hardcommit3.png
+30793,声浪高涨，心跳合拍！,2,【离子火花】弈子每合计消耗650法力值，所有【离子火花】弈子就会获得持续6秒的相当于10%最大生命值的护盾值。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。,0,0,0,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ourheartsaligned2.png
+30809,在剧院中永生,2,最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/immortalizedintheater2.png
+30811,科学狂人,3,每名友军会随机变得更大或更小。  变大的单位获得12%最大生命值、16%物理加成和法术加成。变小的单位获得11%伤害减免和16%攻击速度,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/madscience3.png
+30821,盗宗逆徒,3,获得3个【英雄复制器】。但你不能再将弈子升至3星。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/duplicatordeal3.png
+30822,超级变形重组器,3,你棋盘上的弈子永久变形为1个比自身高1费的随机弈子(最高5费)。然后重铸你的所有装备，获得1个随机黄金阶强化符文，并获得1件随机成装。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandorasbox3.png
+30828,版税,3,获得1个【金铲铲冠冕】和2金币。在剩余游戏时间内，每回合获得2金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/royalties3.png
+30829,克隆,3,每场玩家对战后，获得1个在你棋盘上随机弈子的复制体。  如果你不同的弈子少于3个，你会转而获得金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cloning3.png
+30831,股东大会+,2,获得2个额外的【经纪人格】。位于【经纪人格】内的【经纪人】获得10%最大生命值和额外的50%格子加成。获得1个【蕾欧娜】，1个【艾克】和1个【玛尔扎哈】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/stakeholdermanagement2.png
+30832,生涯规划,3,获得1个【经纪人纹章】和一个【蕾欧娜】。每当弈子从【经纪人】处获得加成时，你都有50%几率获得1金币。  从【经纪人】羁绊中收集到35金币后，获得1个【蒙多医生】和1个【狂徒铠甲】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/managementtrack3.png
+30835,奇异二重奏 III,3,战斗开始时，你独立成对的友军获得8%伤害减免和14%伤害增幅。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/duet3.png
+30843,金色星光秀,3,获得1个2星1费非坦克弈子和1个该弈子某一羁绊的纹章。在3-1回合，额外获得6个该弈子的1星复制体。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/staroftheshow3.png
+30845,小分队,2,当你登场3个或更少的【心之钢】弈子时，将其加成提升140%。获得1个【瑟提】和1个【伊泽瑞尔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/smallsquad2.png
+30854,金字塔骗局,3,与尚未加入金字塔骗局的玩家战斗后，从他们身上偷取1金币，并给予他们该强化符文的弱化版本。  回合开始时：每有1个加入金字塔骗局的玩家，就会获得1金币；如果所有玩家都已加入金字塔骗局，则获得10金币,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme3.png
+30858,强化宝盒,3,立即且在接下来2个阶段开始时各获得一包英雄。（至少1个弈子拥有全息效果！）,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boosterbox3.png
+30859,作弊码 III,3,立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。  作弊码：[4#18028#30859#227],0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cheatcode3.png
+30864,武者之心，灭而后生,3,你下3次输掉玩家对战时，每次都会获得1个5费弈子和2件基础装备。  2026【星神】全球总决赛,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/huanmiechampionshipaugment3.png
+31902,海之歌之冕,3,获得1个【海之歌纹章】、1个【女神之泪】和1个【辛德拉】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beachpopcrown3.png
+31903,摇滚恶魔之冕,3,获得1个【摇滚恶魔纹章】、1个【正义之手】和1个【卡蜜尔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rockcrown3.png
+31904,迅击鼓手之冕,3,获得1个【迅击鼓手纹章】、1个【灭世者的死亡之帽】、1个【巴德】和1个【贾克斯】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/swiftstrikercrown3.png
+31905,法师之冕,3,获得1个【法师纹章】、1个【珠光护手】、1个【斯维因】和1个【吉格斯】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/arcanistcrown3.png
+31906,心之钢之冕,3,获得1个【心之钢纹章】、1个【坚定之心】、1个【奎桑提】和1个【凯隐】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heartsteelcrown3.png
+31907,五杀乐队之冕,3,获得1个【五杀乐队纹章】、1个【反曲之弓】和1个【纳尔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pentakillcrown3.png
+31908,非主流之冕,3,获得1个【非主流纹章】、1个【正义之手】和2个【奇亚娜】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/renegadecrown3.png
+31909,真实伤害之冕,3,获得1个【真实伤害纹章】、1个【无尽之刃】和1个【赛娜】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/truedamagecrown3.png
+31910,舞者之冕,3,获得1个【舞者纹章】、1个【泰坦的坚决】和1个【卡蜜尔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slayercrown3.png
+31911,编舞师之冕,3,获得1个【编舞师纹章】、1个【适应性头盔】和1个【辛德拉】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/choreographercrown3.png
+31912,古典乐之冕,3,获得1个【古典乐纹章】、1个【石像鬼石板甲】和1个【内瑟斯】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/classicalcrown3.png
+31914,音乐制作人之冕,3,获得1个【音乐制作人纹章】、1个【无尽之刃】、1个【塞娜】和1个【卢锡安】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hitmakercrown3.png
+31915,大触打击乐之冕,3,获得1个【大触打击乐纹章】、1个【暴风大剑】和1个【德莱文】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/illbeatscrown3.png
+31916,爵士乐之冕,3,获得1个【爵士乐纹章】、1个【振奋盔甲】、1个【加里奥】和1个【卢锡安】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/jazzcrown3.png
+31917,K/DA之冕,3,获得1个【K/DA纹章】、1个【无用大棒】、1个【妮蔻】和1个【古拉加斯】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kdacrown3.png
+31918,离子火花之冕,3,获得1个【离子火花纹章】、1个【负极斗篷】、1个【伊莉丝】和1个【安妮】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ionicsparkcrown3.png
+31919,棱彩巡演：心之钢+,3,获得【心之钢】棱彩任务、3个【心之钢】弈子、3件基础装备和2金币。  在【(7)心之钢】激活时，让【心之钢】友军造成伤害、格挡伤害和治疗生命值！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heartsteelprismatictour3.png
+31920,棱彩巡演：离子火花+,3,获得【离子火花】棱彩任务、3个【离子火花】弈子、2件基础装备和10金币。    在激活【(7)离子火花】的情况下，在10个回合内收集专辑签名，然后登场【(10)离子火花】！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ionicsparkprismatictour3.png
+31921,棱彩巡演：K/DA+,3,获得【K/DA】棱彩任务、3个【K/DA】弈子、1个【次级英雄复制器】和8次免费刷新。  【K/DA】的弈子总星级达到(21),0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kdaprismatictour3.png
+31922,棱彩巡演：真实伤害+,3,获得【真实伤害】棱彩任务、3个【真实伤害】弈子、3件基础装备和2金币。  在激活【(5)真实伤害】的情况下，完成正确的胜负序列！  在激活【(5)真实伤害】的情况下，完成正确的胜负序列！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/truedamageprismatictour3.png
+31923,棱彩巡演：五杀乐队+,3,获得【五杀乐队】棱彩任务、3个【五杀乐队】弈子、2件基础装备和10金币。  在激活【(7)五杀乐队】的情况下，让【光明使者】拿到多杀并到达10级！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pentakillprismatictour3.png
+40757,锻造器套娃+,3,获得1个【神器锻造器】。在你开启它之后，获得1个【基础装备锻造器】。开启这个【基础装备锻造器】后，又获得8金币。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/nestinganvils3.png
+40809,在剧院中永生,2,最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/immortalizedintheater2.png
+41902,海之歌之环,3,获得1个【海之歌纹章】、1个【拳套】和1个【雷克顿】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beachpopcrown3.png
+41903,摇滚恶魔之环,3,获得1个【摇滚恶魔纹章】、1个【无用大棒】和1个【斯维因】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rockcrown3.png
+41904,迅击鼓手之环,3,获得1个【迅击鼓手纹章】、1个【反曲之弓】、1个【巴德】和1个2星【芸阿娜】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/swiftstrikercrown3.png
+41905,法师之环,3,获得1个【法师纹章】、1个【女神之泪】、1个【斯维因】和1个【卡尔萨斯】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/arcanistcrown3.png
+41906,心之钢之环,3,获得1个【心之钢纹章】、1个【拳套】、1个【奎桑提】和1个【伊泽瑞尔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heartsteelcrown3.png
+41907,五杀乐队之环,3,获得1个【五杀乐队纹章】、1个【负极斗篷】和1个【卡尔萨斯】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pentakillcrown3.png
+41908,非主流之环,3,获得1个【非主流纹章】、1个【拳套】和1个2星【奇亚娜】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/renegadecrown3.png
+41909,真实伤害之环,3,获得1个【真实伤害纹章】、1个【巨人腰带】、1个【艾克】和1个【奇亚娜】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/truedamagecrown3.png
+41910,舞者之环,3,获得1个【舞者纹章】、1个【锁子甲】和1个【贝蕾亚】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slayercrown3.png
+41911,编舞师之环,3,获得1个【编舞师纹章】、1个【巨人腰带】和1个【盖伦】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/choreographercrown3.png
+41912,古典乐之环,3,获得1个【古典乐纹章】、1个【女神之泪】和1个2星【烈娜塔】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/classicalcrown3.png
+41914,音乐制作人之环,3,获得1个【音乐制作人纹章】、1个【暴风大剑】、1个【塞娜】和1个【卢锡安】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hitmakercrown3.png
+41915,大触打击乐之环,3,获得1个【大触打击乐纹章】、1个【女神之泪】和1个【德莱文】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/illbeatscrown3.png
+41916,爵士乐之环,3,获得1个【爵士乐纹章】、1个【反曲之弓】、1个【巴德】和1个2星【卢锡安】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/jazzcrown3.png
+41917,K/DA之环,3,获得1个【K/DA纹章】、1个【无用大棒】和1个【卡莎】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kdacrown3.png
+41918,离子火花之环,3,获得1个【离子火花纹章】、1个【无用大棒】和1个【贝蕾亚】。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ionicsparkcrown3.png
+41919,棱彩巡演：心之钢,3,获得【心之钢】棱彩任务、3个【心之钢】弈子、1个【幸运装备宝箱】和7金币。  在【(7)心之钢】激活时，让【心之钢】友军造成伤害、格挡伤害和治疗生命值！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heartsteelprismatictour3.png
+41920,棱彩巡演：离子火花,3,获得【离子火花】棱彩任务、3个【离子火花】弈子、1个【幸运装备宝箱】和7金币。  在激活【(7)离子火花】的情况下，在10个回合内收集专辑签名，然后登场【(10)离子火花】！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ionicsparkprismatictour3.png
+41921,棱彩巡演：K/DA,3,获得【K/DA】棱彩任务、3个【K/DA】弈子、2个【微型英雄复制器】、1个【次级英雄复制器】和10金币。  【K/DA】的弈子总星级达到(21),0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kdaprismatictour3.png
+41923,棱彩巡演：五杀乐队,3,获得【五杀乐队】棱彩任务、3个【五杀乐队】弈子、1个【幸运装备宝箱】和7金币。  在激活【(7)五杀乐队】的情况下，让【光明使者】拿到多杀并到达10级！,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pentakillprismatictour3.png
+50006,灵活摇摆,3,获得1个随机纹章。在每个阶段开始时，获得1个随机纹章。你的队伍每携带一个纹章，就会获得18生命值。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/flexible3.png
+308541,金字塔骗局，等级2,1,战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png
+308542,金字塔骗局，等级3,1,战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png
+308543,金字塔骗局，等级4,1,战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png
+308544,金字塔骗局，等级5,1,战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png
+308545,金字塔骗局，等级6,1,战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png
+308546,金字塔骗局，等级7,1,战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png
+308547,金字塔骗局，等级8,1,战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。,0,0,,0,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png

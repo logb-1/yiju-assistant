@@ -1,0 +1,174 @@
+﻿装备ID,名称,类型,基础描述,效果描述,合成材料1,合成材料2,羁绊ID,EffectType,tftEquipId,sort,setID,planID,mapID,图标
+1001,暴风之剑,基础装备, +10物理加成,,0,0,,0,0,0,19,19,1,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1001.png
+1002,反曲之弓,基础装备, +10%攻击速度,,0,0,,0,0,0,19,19,2,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1002.png
+1003,无用大棒,基础装备, +10法术加成,,0,0,,0,0,0,19,19,3,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1003.png
+1004,女神之泪,基础装备, +1法力回复,,0,0,,0,0,0,19,19,4,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1004.png
+1005,锁子甲,基础装备, +20护甲,,0,0,,0,0,0,19,19,5,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1005.png
+1006,负极斗篷,基础装备, +20魔法抗性,,0,0,,0,0,0,19,19,6,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1006.png
+1007,巨人腰带,基础装备, +150生命上限,,0,0,,0,0,0,19,19,7,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1007.png
+1008,金铲铲,基础装备,,它必须做点什么…,0,0,,0,0,0,19,19,8,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1008.png
+1009,拳套,基础装备, +20%暴击率,,0,0,,0,0,0,19,19,9,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1009.png
+1010,金锅锅,基础装备,,.……不然它怎么会在这里？,0,0,,0,0,0,19,19,10,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/frying_pan.png
+2001,无尽之刃,成型装备, +35物理加成 +35%暴击率,获得【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。,1001,1009,,0,0,0,19,19,11,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png
+2003,海克斯科技枪刃,成型装备, +20物理加成 +20法术加成 +15%全能吸血 +1法力回复,为生命值百分比最低的友军提供相当于20%造成伤害值的治疗。,1001,1003,,0,0,0,19,19,12,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2003.png
+2004,朔极之矛,成型装备, +18物理加成 +18法术加成 +1法力回复,每次普攻提供5额外法力值。,1001,1004,,0,0,0,19,19,13,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png
+2005,夜之锋刃,成型装备, +10物理加成 +10法术加成 +20护甲 +15%攻击速度,救主灵刃：在40%生命值时，短暂变为不可被选取状态、摆脱负面效果、并治疗15%已损失生命值。,1001,1005,,0,0,0,19,19,14,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2005.png
+2006,汲取剑,成型装备, +15物理加成 +15法术加成 +20魔法抗性 +20%全能吸血,每场战斗仅触发1次：在50%生命值时，获得相当于25%最大生命值的护盾值。在该效果触发后，获得15%全能汲取，持续至战斗结束。,1001,1006,,0,0,0,19,19,15,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png
+2007,斯特拉克的挑战护手,成型装备, +300生命上限 +45物理加成,在60%生命值时，获得相当于携带者40%最大生命值的护盾值，在4秒内快速衰减。,1001,1007,,0,0,0,19,19,16,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/steraksgage.png
+2009,红霸符,成型装备, +45%攻击速度 +3%伤害增幅,攻击和技能的伤害对敌人们造成持续5秒的1%灼烧效果和33%重伤效果。  灼烧：每秒造成目标一部分最大生命值的真实伤害 重伤：降低受到的治疗效果,1002,1002,,0,0,0,19,19,17,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png
+2010,鬼索的狂暴之刃,成型装备, +10%攻击速度 +10法术加成,每秒获得7%可叠加的攻击速度。,1002,1003,,0,0,0,19,19,18,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png
+2011,虚空之杖,成型装备, +35法术加成 +15%攻击速度 +1法力回复,攻击和技能伤害都会对目标施加持续5秒的30%魔抗击碎。这个效果不会叠加。  魔抗击碎：降低魔法抗性,1002,1004,,0,0,0,19,19,19,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png
+2012,泰坦的坚决,成型装备, +20护甲 +10%攻击速度,在攻击或受到伤害时获得2%物理加成和法术加成，至多可叠加25次。  在叠满层数后，获得15%最大生命值，并获得不可阻挡效果。,1002,1005,,0,0,0,19,19,21,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png
+2013,海妖之怒,成型装备, +10物理加成 +20魔法抗性 +10%攻击速度,攻击提供3.5%可叠加的物理加成，至多至15次攻击。在15次攻击后，获得15%攻击速度。,1002,1006,,0,0,0,19,19,22,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/krakensfury.png
+2014,纳什之牙,成型装备, +150生命上限 +15法术加成 +15%攻击速度 +20%暴击率,每次普攻提供2额外法力值，如果暴击则提供额外的4法力值。,1002,1007,,0,0,0,19,19,23,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/nashorstooth.png
+2016,班克斯的魔法帽,成型装备, +60法术加成,从所有来源中获得15%额外法术加成。这顶不起眼的帽子可以帮助你创造，或毁灭，这个世界本身。  额外法术加成:0%,1003,1003,,28,0,0,19,19,24,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png
+2017,大天使之杖,成型装备, +30法术加成 +1法力回复,战斗开始时：在战斗期间，每5秒获得20%法术加成。,1003,1004,,0,0,0,19,19,25,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png
+2018,冕卫,成型装备, +150生命上限 +10法术加成 +20护甲,战斗开始时：获得持续8秒的相当于20%最大生命值的护盾值。  携带者获得的所有治疗量和护盾值提升20%。,1003,1005,,0,0,0,19,19,26,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png
+2019,离子火花,成型装备, +350生命上限 +15法术加成 +35魔法抗性,对2格内的敌人们施加30%魔抗击碎。在敌人施放一次技能时，对该敌人造成相当于该敌人150%法力值消耗的魔法伤害。 魔抗击碎：降低魔抗值,1003,1006,,0,0,0,19,19,27,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2019.png
+2020,莫雷洛秘典,成型装备, +150生命上限 +20法术加成 +1法力回复,攻击和技能的伤害对敌人们造成持续10秒的1%灼烧效果和33%重伤效果。  灼烧：每秒造成目标一部分最大生命值的真实伤害 重伤：降低受到的治疗效果,1003,1007,,0,0,0,19,19,28,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png
+2022,蓝霸符,成型装备, +15物理加成 +15法术加成 +6法力回复,战斗开始时：获得10法力值。,1004,1004,,0,0,0,19,19,29,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png
+2023,圣盾使的誓约,成型装备, +25护甲 +25魔法抗性 +1法力回复,战斗开始时：获得20法力值。  在40%生命值时，获得15法力值和相当于20%最大生命值的护盾值。,1004,1005,,0,0,0,19,19,30,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2023.png
+2024,适应性头盔,成型装备, +20魔法抗性 +3法力回复,从所有来源中获得额外的15%法力值。携带者获得基于其角色定位的一个额外加成：  坦克和战士：获得35护甲和魔抗。  其它角色定位：获得10%物理加成和法术加成。,1004,1006,,0,0,0,19,19,31,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/adaptivehelm.png
+2025,振奋盔甲,成型装备, +300生命上限 +10%伤害减免 +2法力回复,每秒回复2%已损失生命值。,1004,1007,,0,0,0,19,19,32,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png
+2027,棘刺背心,成型装备, +50护甲,获得6%最大生命值。  使来自攻击的伤害降低5%。在被任一攻击命中时，对邻格所有敌人造成100魔法伤害。  冷却时间：2秒,1005,1005,,0,0,0,19,19,33,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2054.png
+2028,石像鬼石板甲,成型装备, +100生命上限 +25护甲 +25魔法抗性,每有一个敌人正在以携带者为目标，携带者就会获得10护甲和10魔抗。,1005,1006,,0,0,0,19,19,34,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png
+2029,日炎斗篷,成型装备, +150生命上限 +20护甲,获得8%最大生命值。  每过2秒，对2格内的一名敌人施加持续10秒的1%灼烧效果和33%重伤效果。  灼烧：每秒造成目标一部分最大生命值的真实伤害 重伤：降低受到的治疗效果,1005,1007,,0,0,0,19,19,35,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2329.png
+2031,巨龙之爪,成型装备, +60魔法抗性,获得9%最大生命值。  每2秒治疗2.5%最大生命值。,1006,1006,,0,0,0,19,19,36,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2031.png
+2032,薄暮法袍,成型装备, +250生命上限 +20魔法抗性,2格内的敌人们会被施加30%护甲击碎。在战斗的最初15秒获得15护甲和魔抗。  护甲击碎：降低护甲值,1006,1007,,0,0,0,19,19,37,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/evenshroud.png
+2034,狂徒铠甲,成型装备, +550生命上限,获得18%最大生命值。,1007,1007,,0,0,0,19,19,38,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png
+2036,金铲铲冠冕,成型装备,,你的队伍获得+1最大队伍规模。  在你赢下战斗时，有10%几率掉落1金币。  “……某位英雄的心……”,1008,1008,,1,0,0,19,19,39,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2036.png
+2037,最后的轻语,成型装备, +15物理加成 +20%攻击速度 +20%暴击率,来自攻击和技能的伤害会对目标施加持续3秒的30%护甲击碎。这个效果不会叠加。  护甲击碎：降低护甲值,1002,1009,,0,0,0,19,19,40,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png
+2038,珠光护手,成型装备, +35%暴击率 +35法术加成,获得【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。,1003,1009,,0,0,0,19,19,41,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png
+2039,正义之手,成型装备, +20%暴击率 +1法力回复,获得2个效果： -18%物理加成和18%法术加成。 -12%全能汲取。  生命值高于50%时，物理加成和法术加成翻倍。生命值低于50%时，全能汲取效果翻倍。,1004,1009,,0,0,0,19,19,42,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png
+2040,坚定之心,成型装备, +300生命上限 +20护甲 +20%暴击率,获得5%伤害减免。在高于50%生命值时，转而获得15%伤害减免。,1005,1009,,28,0,0,19,19,43,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/nightharvester.png
+2041,水银,成型装备, +20魔法抗性 +15%攻击速度 +20%暴击率,战斗开始时：获得持续18秒的控制免疫效果。  每秒获得3%可叠加的攻击速度。,1006,1009,,0,0,0,19,19,44,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2041.png
+2042,强袭者的链枷,成型装备, +150生命上限 +10%攻击速度 +20%暴击率 +10%伤害增幅,暴击提供持续5秒的5%伤害增幅，可叠加至多4次。,1007,1009,,0,0,0,19,19,45,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/strikersflail.png
+2044,秘法手套,成型装备, +150生命上限 +20%暴击率,每一回合：装备2件随机装备。  [需要用掉3个装备格。],1009,1009,,6,0,0,19,19,46,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2044.png
+2045,锐利之刃,成型装备, +60物理加成,从所有来源中获得15%额外物理加成。  额外物理加成：0%,1001,1001,,28,0,0,19,19,47,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png
+2046,巨人捕手,成型装备, +15物理加成 +15法术加成 +15%攻击速度 +15%伤害增幅,对抗坦克时获得15%额外伤害增幅。,1001,1002,,0,0,0,19,19,48,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2046.png
+2047,金锅锅冠冕,成型装备,,你的队伍获得+1最大队伍规模。  在携带者倒下时，有10%几率掉落1金币。  “充满了某位哲学家的智慧……”,1010,1010,,1,0,0,19,19,49,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/tactician_s_shield.png
+2048,金锅铲冠冕,成型装备,,你的队伍获得+1最大队伍规模。  在战斗10秒后，有10%几率掉落1金币。  “……以及一点运气。”,1010,1008,,1,0,0,19,19,50,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/tactician_s_cape.png
+2059,光明版无尽之刃,光明武器, +75物理加成 +75%暴击率,获得【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。,0,0,,0,0,0,19,19,51,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2548.png
+2060,光明版海克斯科技枪刃,光明武器, +40物理加成 +40法术加成 +30%全能吸血 +2法力回复,为生命值百分比最低的友军提供相当于40%造成伤害值的治疗。,0,0,,0,0,0,19,19,52,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2549.png
+2061,光明版朔极之矛,光明武器, +35物理加成 +35法术加成 +2法力回复,每次普攻提供10额外法力值。,0,0,,0,0,0,19,19,53,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2550.png
+2062,光明版夜之锋刃,光明武器, +30物理加成 +30法术加成 +40护甲 +30%攻击速度,救主灵刃：在40%生命值时，短暂变为不可被选取状态并摆脱负面效果、并治疗所有已损失生命值。,0,0,,0,0,0,19,19,54,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2551.png
+2063,光明版汲取剑,光明武器, +30物理加成 +30法术加成 +40魔法抗性 +40%全能吸血,每场战斗仅触发1次：在50%生命值时，获得相当于50%最大生命值的护盾值。在该效果触发后，获得30%全能汲取，持续至战斗结束。,0,0,,0,0,0,19,19,55,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2552.png
+2064,光明版斯特拉克的挑战护手,光明武器, +600生命上限 +90物理加成,在60%生命值时，获得相当于携带者80%最大生命值的护盾值，在6秒内快速衰减。,0,0,,0,0,0,19,19,56,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/steraksmegashield.png
+2065,光明版红霸符,光明武器, +80%攻击速度 +6%伤害增幅,攻击和技能的伤害对敌人们造成持续5秒的2%灼烧效果和33%重伤效果。  灼烧：每秒造成目标一部分最大生命值的真实伤害 重伤：降低受到的治疗效果 ,0,0,,0,0,0,19,19,57,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2554.png
+2066,光明版鬼索的狂暴之刃,光明武器, +20法术加成 +25%攻击速度,每秒获得16%可叠加的攻击速度。,0,0,,0,0,0,19,19,58,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2555.png
+2067,光明版虚空之杖,光明武器, +75法术加成 +30%攻击速度 +2法力回复,攻击和技能伤害都会对目标施加持续至战斗环节结束的30%魔抗击碎。这个效果不会叠加。  魔抗击碎：降低魔法抗性,0,0,,0,0,0,19,19,59,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/icathiasrevenge.png
+2068,光明版泰坦的坚决,光明武器, +40护甲 +20%攻击速度,在攻击或受到伤害时获得4%物理加成和4%法术加成，至多可叠加25次。  在叠满层数后，获得30%最大生命值，并获得不可阻挡效果。,0,0,,0,0,0,19,19,60,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2557.png
+2069,光明版海妖之怒,光明武器, +20物理加成 +40魔法抗性 +20%攻击速度,攻击提供7%可叠加的物理加成，至多至15次攻击。在15次攻击后，获得30%攻击速度。,0,0,,0,0,0,19,19,61,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/torrentialmaelstrom.png
+2070,光明版纳什之牙,光明武器, +300生命上限 +30法术加成 +20%攻击速度 +40%暴击率,每次普攻提供4额外法力值，如果暴击则提供额外的6法力值。,0,0,,0,0,0,19,19,62,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/thebaronsgift.png
+2071,光明版班克斯的魔法帽,光明武器, +115法术加成,从所有来源中获得30%额外法术加成。它见证过——并释放过——奇迹和灾难。  额外法术加成:0%,0,0,,28,0,0,19,19,63,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2560.png
+2072,光明版大天使之杖,光明武器, +60法术加成 +2法力回复,战斗开始时：在战斗期间，每5秒获得40%法术加成。,0,0,,0,0,0,19,19,64,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2561.png
+2073,光明版冕卫,光明武器, +200生命上限 +10法术加成 +20护甲,战斗开始时：获得持续8秒的相当于30%最大生命值的护盾值。  携带者获得的所有治疗量和护盾值提升50%。,0,0,,0,0,0,19,19,65,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/royalcrownshield.png
+2074,光明版离子火花,光明武器, +500生命上限 +30法术加成 +70魔法抗性,对2格内的敌人们施加30%魔抗击碎。在敌人施放一次技能时，对该敌人造成相当于该敌人300%法力值消耗的魔法伤害。 [直接伤害类装备] 魔抗击碎：降低魔抗值,0,0,,0,0,0,19,19,66,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2563.png
+2075,光明版莫雷洛秘典,光明武器, +300生命上限 +35法术加成 +2法力回复,攻击和技能的伤害对敌人们造成持续10秒的2%灼烧效果和33%重伤效果。  灼烧：每秒造成目标一部分最大生命值的真实伤害 重伤：降低受到的治疗效果,0,0,,0,0,0,19,19,67,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2564.png
+2076,光明版蓝霸符,光明武器, +40物理加成 +40法术加成 +12法力回复,战斗开始时：获得20法力值。,0,0,,0,0,0,19,19,68,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2565.png
+2077,光明版圣盾使的誓约,光明武器, +50护甲 +50魔法抗性 +2法力回复,战斗开始时：获得40法力值。  在40%生命值时，获得30法力值和相当于50%最大生命值的护盾值。,0,0,,0,0,0,19,19,69,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2566.png
+2078,光明版适应性头盔,光明武器, +40魔法抗性 +6法力回复,从所有来源中获得额外的30%法力值。携带者获得基于角色定位的一个额外加成：  坦克/战士：获得85护甲和魔抗。  其它角色定位：获得35%物理加成和法术加成。,0,0,,0,0,0,19,19,70,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/jakshotheprotean.png
+2079,光明版振奋盔甲,光明武器, +700生命上限 +18%伤害减免 +4法力回复,每秒回复4%已损失生命值。,0,0,,0,0,0,19,19,71,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/morespiritedvisage.png
+2080,光明版棘刺背心,光明武器, +100护甲,获得12%最大生命值。  使来自攻击的伤害降低10%。在被任一攻击命中时，对邻格所有敌人造成200魔法伤害。  冷却时间：2秒,0,0,,0,0,0,19,19,72,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2569.png
+2081,光明版石像鬼石板甲,光明武器, +400生命上限 +50护甲 +50魔法抗性,每有一个敌人正在以携带者为目标，携带者就会获得20护甲和20魔抗。,0,0,,0,0,0,19,19,73,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2570.png
+2082,光明版日炎斗篷,光明武器, +300生命上限 +40护甲,获得16%最大生命值。  每2秒，对2格内的一名敌人施加持续10秒的2%灼烧效果和33%重伤效果。  灼烧：每秒造成目标一部分最大生命值的真实伤害 重伤：降低受到的治疗效果,0,0,,0,0,0,19,19,74,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2571.png
+2083,光明版巨龙之爪,光明武器, +120魔法抗性,获得28%最大生命值。  每2秒治疗5%最大生命值。,0,0,,0,0,0,19,19,75,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2572.png
+2084,光明版薄暮法袍,光明武器, +500生命上限 +40魔法抗性,3格内的敌人们会被施加30%护甲击碎。在战斗的最初20秒获得50护甲和魔抗。  护甲击碎：降低护甲值,0,0,,0,0,0,19,19,76,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/equinox.png
+2085,光明版狂徒铠甲,光明武器, +1300生命上限,获得36%最大生命值。,0,0,,0,0,0,19,19,77,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2574.png
+2086,光明版最后的轻语,光明武器, +45物理加成 +40%攻击速度 +40%暴击率,来自攻击和技能的伤害会对目标施加持续到战斗环节结束的30%护甲击碎。这个效果不会叠加。  护甲击碎：降低护甲值,0,0,,0,0,0,19,19,78,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2575.png
+2087,光明版珠光护手,光明武器, +75法术加成 +75%暴击率,获得【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。,0,0,,0,0,0,19,19,79,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2576.png
+2088,光明版正义之手,光明武器, +40%暴击率 +2法力回复,获得2个效果： -35%物理加成和35%法术加成。 -25%全能汲取。  生命值高于50%时，物理加成和法术加成翻倍。生命值低于50%时，全能汲取效果翻倍。,0,0,,0,0,0,19,19,80,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2577.png
+2089,光明版坚定之心,光明武器, +500生命上限 +40护甲 +40%暴击率,获得10%伤害减免。在高于50%生命值时，转而获得30%伤害减免。,0,0,,28,0,0,19,19,81,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/midnightreaper.png
+2090,光明版水银,光明武器, +40魔法抗性 +40%攻击速度 +40%暴击率,战斗开始时：获得持续45秒的控制免疫效果。  每秒获得6%可叠加的攻击速度。,0,0,,0,0,0,19,19,82,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2579.png
+2091,光明版强袭者的链枷,光明武器, +300生命上限 +20%攻击速度 +40%暴击率 +20%伤害增幅,暴击提供持续5秒的10%伤害增幅，可叠加至多4次。,0,0,,0,0,0,19,19,83,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/chainstriker.png
+2092,光明版秘法手套,光明武器, +150生命上限 +20%暴击率,每回合：装备2件随机光明版装备。  [需要用掉3个装备格。],0,0,,15,0,0,19,19,84,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2581.png
+2093,光明版锐利之刃,光明武器, +100物理加成,从所有来源中获得30%额外物理加成。  额外物理加成：0%,0,0,,28,0,0,19,19,85,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2582.png
+2094,光明版巨人捕手,光明武器, +30物理加成 +30法术加成 +30%攻击速度 +30%伤害增幅,对抗坦克时获得30%额外伤害增幅。,0,0,,0,0,0,19,19,86,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2583.png
+3001,英雄复制器,-1,,用在一位英雄身上，即可生成一个该英雄的1星版本到你的备战区。  [消耗品-这个物品会在使用后消失。],0,0,,8,0,0,19,19,135,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3701.png
+3002,装备重铸器,-1,,拆卸所有装备并将它们随机变形为拥有相似类型和品质的全新装备。  [消耗品-这个物品会在使用后消失。],0,0,,19,0,0,19,19,136,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3502.png
+3003,装备拆卸器,-1,,用在一位英雄身上即可取下其所有装备。  [无法对战斗中的英雄使用。] [消耗品-这个物品会在使用后消失。],0,0,,20,0,0,19,19,137,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3503.png
+3004,灌铅骰子,-1,,对一个英雄使用这个，即可使商店进行一次特殊刷新且该次刷新仅包含与该英雄拥有一个相同特质/职业的英雄。  [消耗品-这个物品会在使用后消失。],0,0,,22,0,0,19,19,138,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3504.png
+3005,纹章之书,-1,,将这本书拖拽到商店处可开启一个全是纹章的武器库！你将有30秒的时间来做出选择！,0,0,,23,0,0,19,19,139,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3505.png
+3007,基础装备锻造器,-1,,将此物拖拽至商店，即可打开一个满是基础装备的武器库！你将有30秒时间来进行选择。,0,0,,23,0,0,19,19,140,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3507.png
+3008,成装锻造器,-1,,将此物拖拽至商店，即可打开一个满是成装的武器库！你将有30秒时间来进行选择。,0,0,,23,0,0,19,19,141,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3508.png
+3009,神器装备锻造器,-1,,将此物拖拽至商店，即可打开一个满是神器的武器库！你将有30秒时间来进行选择。,0,0,,23,0,0,19,19,142,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3509.png
+3010,次级英雄复制器,-1,,用在一位3阶或以下的英雄身上，即可生成一个该英雄的1星版本到你的备战区。  [消耗品-这个物品会在使用后消失],0,0,,8,0,0,19,19,143,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3710.png
+3014,商店回溯器,-1,,在一位英雄身上使用，使用后可使商店进行一次特殊刷新，该次刷新会刷新出与上次商店相同的5张棋子  [消耗品-这个装备会在被使用后消失],0,0,,9,0,0,19,19,144,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3105.png
+3015,辅助装锻造器,-1,,将此物拖拽至商店，即可打开一个满是辅助装的武器库！你将有30秒时间来进行选择。,0,0,,23,0,0,19,19,145,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/support_anvil.png
+3016,免费刷新道具,-1,,将此物拖拽至商店，即可刷新免费刷新一次你的商店。,0,0,,23,0,0,19,19,146,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3507.png
+3017,五费刷新道具,-1,,将此物拖拽至商店，即可免费刷新一次商店，并且本次刷新将全为5费棋子。,0,0,,23,0,0,19,19,147,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3508.png
+3018,推荐装备选择器,-1,,用在一位英雄身上，即可打开一个满是该英雄推荐装备的武器库！你有30秒时间来进行选择。,0,0,,40,0,0,19,19,148,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3508.png
+3019,金制拆卸器,-1,,用在一位英雄身上即可取下其所有装备，次数不限。,0,0,,20,0,0,19,19,149,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/golden_remover.png
+3020,杰作升级,-1,,用在一位英雄身上即可开启一个武器库，包含该弈子可合成成装的光明版本。将你所选的装备升级为光明版，并将其卸下。,0,0,,35,0,0,19,19,150,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/masterwork_upgrade.png
+3021,战利品,-1,,将此物拖拽至商店，即可打开一个满是限时装备的战利品武器库！你将有30秒时间来进行选择。,0,0,,23,0,0,19,19,151,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/plunderequipment_anvil.png
+3028,打捞术,-1,,对一个弈子使用，即可移除其所有装备并将它们拆解为基础装备。  [消耗品-这个装备会在使用后消失。],0,0,,21,0,0,19,19,157,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/salvager.png
+3029,幸运装备宝箱,特殊装备,,用在一个弈子身上即可开启一个武器库，包含为其特别定制的装备。  这些装备都是基于该弈子的推荐装备。,0,0,,40,0,0,19,19,158,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/luckyitemchest.png
+6019,基克的先驱,辅助装备, +150生命上限,提供【攻击速度】33%攻击速度给携带者和同一排2格内的友军。,0,0,,0,0,0,19,19,201,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2007.png
+6020,兰顿之兆,辅助装备, +150生命上限,提供【护甲】40护甲和【魔法抗性】40魔法抗性给携带者和1格内的友军。,0,0,,0,0,0,19,19,202,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3602.png
+6021,能量圣杯,辅助装备, +150生命上限,提供25%法术加成和1法力回复给携带者和同一排2格内的友军。,0,0,,0,0,0,19,19,203,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2124.png
+6022,兹若特传送门,辅助装备, +150生命上限,召唤1个大型虚灵。它的强度基于阶段数提升。  [唯一-每位英雄仅限1件],0,0,,37,0,0,19,19,204,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2214.png
+6052,大亨之铠,神器装备, +300生命上限,在承受伤害时提供1护甲、1魔抗和3生命值，这个效果至多叠加35次。  在满层时，提供【金币】1金币并且每11秒继续提供【金币】1金币。  [唯一-每位英雄仅限1件],0,0,,0,0,0,19,19,88,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/5004.png
+6054,死亡之蔑,神器装备, +25物理加成 +15%攻击速度 +40护甲 +25%全能吸血,携带者受到的50%伤害会转而在4秒里作为非关键伤害来持续扣除。  [唯一-每位英雄仅限1件],0,0,,0,0,0,19,19,90,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3609.png
+6057,三相之力,神器装备,,成吨的一切！,0,0,,0,0,0,19,19,93,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3607.png
+6058,魔蕴,神器装备, +15物理加成 +15法术加成 +1法力回复,在施放第一个技能后，在5秒里持续回复共110法力值。,0,0,,0,0,0,19,19,94,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3604.png
+6059,金币收集者,神器装备, +35物理加成 +20%暴击率,携带者的攻击和技能会终结低于12%最大生命值的目标。终结有25%几率掉落【金币】1金币。  [唯一-每个弈子仅可装备1件],0,0,,0,0,0,19,19,95,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3603.png
+6060,中娅悖论,神器装备, +25法术加成 +25护甲 +25魔法抗性,每场战斗一次：在40%生命值时，携带者获得持续3秒的免疫伤害、不可阻挡和不可被选取效果。  [唯一-每位英雄仅限1件],0,0,,0,0,0,19,19,96,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/3610.png
+6061,碎舰者,神器装备, +60护甲 +60魔法抗性,战斗开始时：如果邻格内没有己方弈子，获得500生命值、15%物理加成和15%法术加成。,0,0,,0,0,0,19,19,97,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2098.png
+6065,投机者之刃,神器装备, +55%攻击速度,获得【攻击速度】1%x你的【金币】金币存款的攻击速度(在【金币】30金币时达到最大值)。  每次攻击有5%几率掉落【金币】1金币。  [唯一-每位英雄仅限1件],0,0,,0,0,0,19,19,101,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/5008.png
+6067,飞升护符,神器装备, +450生命上限 +20物理加成 +20法术加成,在22秒后，获得100%最大生命值、12法力回复和120%伤害增幅，持续到战斗环节结束。,0,0,,0,0,0,19,19,103,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/talisman_of_ascension.png
+6069,鱼骨头,神器装备, +35物理加成 +25%攻击速度,携带者的攻击会瞄准随机的敌人。获得+2攻击距离。,0,0,,0,0,0,19,19,105,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/fishbones.png
+6070,连指手套,神器装备, +65%攻击速度 +15%伤害增幅,将携带者缩小，为其提供移动速度提升并免疫缓速、灼烧、以及重伤。  缓速：降低攻击速度 灼烧：每秒造成目标一部分最大生命值的真实伤害 重伤：降低受到的治疗效果,0,0,,0,0,0,19,19,106,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/mittens.png
+6071,卢登的激荡,神器装备, +55物理加成 +55法术加成,在击败目标时，会对与目标相距最近的2个敌人造成魔法伤害，伤害值为100%的过量伤害外加130。,0,0,,0,0,0,19,19,107,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/luden_s_tempest.png
+6072,密银黎明,神器装备, +150物理加成 +30护甲 +30魔法抗性 +30%全能吸血,为携带者提供免疫晕眩的效果，并且携带者的攻击可以使目标晕眩0.8秒。  携带者的攻击速度锁定为0.5。,0,0,,0,0,0,19,19,108,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/silvermere_dawn.png
+6075,智慧末刃,神器装备, +300生命上限 +20护甲 +20魔法抗性 +25%攻击速度,攻击造成25额外魔法伤害。  治疗携带者，数额为25%的所有已造成魔法伤害。  这个伤害基于阶段而提升。,0,0,,0,0,0,19,19,111,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/wit_s_end.png
+6076,禁忌雕像,神器装备, +500生命上限 +2法力回复,护盾效果会将其50%的护盾值转化为最大生命值作为替代。,0,0,,0,0,0,19,19,112,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/forbidden_idol.png
+6079,视界专注,神器装备, +250生命上限 +20护甲 +20魔法抗性 +2法力回复,将一名敌人晕眩时会引发闪电对其进行打击，造成相当于其30%最大生命值的魔法伤害。 ,0,0,,0,0,0,19,19,115,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/horizon_focus.png
+6080,疾射火炮,神器装备, +55%攻击速度 +8%伤害增幅,获得+1攻击距离，并且这个距离会在携带者每击败一个敌人时提升1。,0,0,,0,0,0,19,19,116,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/rapid_firecannon.png
+6083,枯萎珠宝,神器装备, +20法术加成 +2法力回复,造成魔法伤害时会将目标的魔抗削减2。如果目标的魔抗是0，则转而会为携带者提供2法力值。  技能伤害每0.5秒仅能在每个敌人身上触发一次此效果。,0,0,,0,0,0,19,19,119,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/blighting_jewel.png
+6084,探索者的护臂,神器装备, +25法术加成 +15护甲 +15魔法抗性 +25%全能吸血,参与击败后会使携带者的护甲、魔抗和法术加成提升20。,0,0,,0,0,0,19,19,120,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/seeker_s_armguard.png
+6085,光盾徽章,神器装备, +55护甲 +55魔法抗性,每3秒，为生命值百分比最低的那个友军提供护盾，护盾值相当于携带者70%的护甲与魔抗总和，持续5秒。  在倒下时，将这个护盾效果提供给所有友军。,0,0,,0,0,0,19,19,121,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/lightshield_crest.png
+6086,巫妖之祸,神器装备, +55法术加成 +10%攻击速度,携带者在每次技能施放后的第一次攻击造成175额外魔法伤害。  这个伤害基于阶段而提升。,0,0,,0,0,0,19,19,122,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/lich_bane.png
+6087,纳沃利烁刃,神器装备, +10法术加成 +20%攻击速度,攻击提供4%可叠加的攻击速度。每3次攻击还会提供2%物理加成和2%法术加成。,0,0,,0,0,0,19,19,123,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/flickerblade.png
+6088,斯塔缇克电刃,神器装备, +25法术加成 +40%攻击速度,每第3次攻击对6名敌人造成15+35%携带者额外法术加成的额外魔法伤害。,0,0,,0,0,0,19,19,124,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/statikkshiv.png
+6089,顽强不屈,神器装备, +500生命上限 +20护甲 +20魔法抗性,携带者的移动速度大幅降低。  获得15%最大生命值、不可阻挡效果，并将当前目标拉到近战距离。  [唯一-每位英雄仅限1件],0,0,,0,0,0,19,19,125,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/theindomitable.png
+6090,巨型九头蛇,神器装备, +300生命上限 +20物理加成 +20%攻击速度,攻击对目标和邻格敌人造成相当于携带者2%最大生命值外加4%物理加成的额外物理伤害。,0,0,,0,0,0,19,19,126,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/titanichydra.png
+6091,黎明核心,特殊装备, +20物理加成 +20法术加成 +1法力回复,携带者的最大法力值缩减10。后续的技能施放会使最大法力值缩减5%，直至最小值15。,0,0,,0,0,0,19,19,127,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/dawncore.png
+6092,黎明圣盾,神器装备, +400生命上限 +50护甲,每2.5秒，从1格内的敌人们处获取3护甲，并治疗相当于携带者15%护甲值的生命值。  如果还携带了【黄昏圣盾】，则转而每1.25秒触发这件装备的效果。  治疗效果基于阶段提升。,0,0,,0,0,0,19,19,128,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/aegisofdawn.png
+6093,黄昏圣盾,神器装备, +400生命上限 +70魔法抗性,每2.5秒，从1格内的敌人们处获取3魔抗，并造成相当于携带者18%魔抗值的魔法伤害。  如果还携带了【黎明圣盾】，则转而每1.25秒触发这件装备的效果。  伤害基于阶段提升。,0,0,,0,0,0,19,19,129,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/aegisofdusk.png
+6094,虚空护手,神器装备, +300生命上限 +10%伤害减免,储存30%最大生命值并且每秒储存额外的2.5%。在倒下时，释放相当于生命值储量的魔法伤害，分摊给4格内的敌人们。  唯一：一个弈子仅限一件,0,0,,0,0,0,19,19,130,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidgauntlet.png
+6095,帽子饮品,神器装备, +25物理加成 +25法术加成 +25%攻击速度,携带者在每次参与击败后带上一顶帽子。携带者从每顶帽子中获得1%物理加成和法术加成。倒下时，失去20%总帽子数。(帽子数：0),0,0,,28,0,0,19,19,131,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/cappajuice.png
+6096,恶火小斧,神器装备, +400生命上限 +20%全能吸血,攻击造成相当于携带者3%最大生命值的额外物理伤害。每1%已损失生命值，获得1.5%攻击速度。,0,0,,0,0,0,19,19,132,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/hellfirehatchet.png
+6098,永恒契约,神器装备, +35法术加成 +1法力回复,每场战斗仅触发1次：绑定最大生命值最高的那个己方弈子。如果其倒下，则获得10法力回复和40%法术加成。  当该友军使用其技能时，获得10法力值。每6秒，为该友军提供护盾值，数额相当于携带者的200%法术加成。,0,0,,0,0,0,19,19,134,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/eternalpact.png
+9474,天祈绘卷,特殊装备,,战斗开始时，该装备会变为1件随机推荐装备。  只能由【国风】弈子携带。  你可以通过将携带者移到备战席来移除这个装备。,0,0,,0,0,0,19,19,172,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_scrollofheavenlyprayer.png
+9475,异兽绘卷,特殊装备, +20物理加成 +20法术加成 +3法力回复 +15%全能吸血,立刻获得相当于你20%玩家生命值的经验值(已获得：0经验值)。吞噬万曲之兽对你虎视眈眈，这份威压将笼罩至游戏结束。如果你连续输掉2场玩家对战，异兽会将你吞噬！  当你赢得玩家对战时，获得4经验值，若你已到达10级则获得200经验值。通过获得999经验值到达11级后，你将开悟异兽，并羽化登仙。  只能由【国风】弈子携带该装备。,0,0,,0,0,0,19,19,173,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_scrollofthebeast.png
+9476,本命选择器#1,特殊装备,,将【本命选择器】用在一个【心之钢】弈子身上。,0,0,,0,0,0,19,19,174,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_biasselectora.png
+9477,本命选择器#2,特殊装备,,将【本命选择器】用在一个【心之钢】弈子身上。,0,0,,0,0,0,19,19,175,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_biasselectorb.png
+9478,蒙多医生的唱片合约,特殊装备,,对一个弈子使用，将其签约为【录音艺人】。该弈子造成击败时会使【蒙多医生】永久获得25生命值，且该弈子获得5%伤害增幅。  消耗品-这个物品会在使用后消失 装备的弈子被出售或移至备战席时返还该装备。,0,0,,0,0,0,19,19,176,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_recordmogul.png
+9479,已没收！,-1,,这件危险的装备已被【萨科】没收了。,0,0,,0,0,0,19,19,177,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/confiscated.png
+9481,巴德的旅者号角,特殊装备,,将【巴德】的技能替换为一个召唤木灵的技能，你可以出售这些木灵来获取经验值。施放该技能需额外消耗130法力值。  只能由【巴德】携带该装备。将【巴德】移至备战席，即可移除该装备！在超时状态施放后，或在野怪对战回合中，会暂时中断。,0,0,,0,0,0,19,19,177,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_bardhorn.png
+9485,小型安可应援,特殊装备,,用在一个3费或以下的【离子火花】弈子身上，即可生成1个该弈子的1星复制体到你的备战席。,0,0,,8,0,0,19,19,205,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_ionicspark_lesserencore.png
+9486,喜悦护符,-1,,用在一个【离子火花】弈子身上，可为其提供15%最大生命值。  消耗品-这个物品会在使用后消失。,0,0,,50,0,0,19,19,206,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_ionicspark_hpitemicon.png
+9487,热情护符,-1,,用在一个【离子火花】弈子身上，可为其提供15%法术加成。  消耗品-这个物品会在使用后消失。,0,0,,50,0,0,19,19,207,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_ionicspark_apitem.png
+9488,元气护符,-1,,用在一个【离子火花】弈子身上，可为其提供12%攻击速度。  消耗品-这个物品会在使用后消失。,0,0,,50,0,0,19,19,208,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_ionicspark_asitem.png
+9489,无畏护符,-1,,用在一个【离子火花】弈子身上，可为其提供15%物理加成。  消耗品-这个物品会在使用后消失。,0,0,,50,0,0,19,19,209,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_ionicspark_critem.png
+41901,海之歌纹章,转职纹章, +250生命上限 +2法力回复,携带者获得【海之歌】特质/职业。,1008,1004,508,2,0,0,19,19,179,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41901.png
+41902,古典乐纹章,转职纹章, +20护甲 +20魔法抗性 +20%攻击速度,携带者获得【古典乐】特质/职业。被其技能命中的敌人会陷入沉醉3秒。  陷入【沉醉】的敌人会为【古典乐】弈子提供加成。,1008,1002,501,2,0,0,19,19,180,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41902.png
+41903,心之钢纹章,转职纹章, +20护甲 +20魔法抗性 +15物理加成 +15法术加成,携带者获得【心之钢】特质/职业。  【本命】效果：获得每种【心之钢】加成的125%,1008,1005,504,2,0,0,19,19,181,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41903.png
+41905,大触打击乐纹章,转职纹章, +300生命上限 +20%攻击速度,携带者获得【大触打击乐】特质/职业。,1008,1007,500,2,0,0,19,19,183,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41905.png
+41906,离子火花纹章,转职纹章, +20护甲 +20魔法抗性 +20%攻击速度,携带者获得【离子火花】特质/职业。,1008,1006,513,2,0,0,19,19,184,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41906.png
+41907,爵士乐纹章,转职纹章, +100生命上限 +10%攻击速度,携带者获得【爵士乐】特质/职业。,0,0,506,2,0,0,19,19,185,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41907.png
+41908,K/DA纹章,转职纹章, +100生命上限 +10物理加成 +10法术加成,携带者获得【K/DA】特质/职业。,1008,1003,507,2,0,0,19,19,186,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41908.png
+41909,五杀乐队纹章,转职纹章, +250生命上限 +15物理加成 +15法术加成,携带者获得【五杀乐队】特质/职业。,1008,1001,509,2,0,0,19,19,187,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41909.png
+41910,摇滚恶魔纹章,转职纹章, +250生命上限 +15%攻击速度 +20%暴击倍率,携带者获得【摇滚恶魔】特质/职业。,1008,1009,511,2,0,0,19,19,188,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41910.png
+41911,真实伤害纹章,转职纹章, +150生命上限 +10物理加成 +10法术加成,携带者获得【真实伤害】特质/职业。,0,0,512,2,0,0,19,19,189,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41911.png
+41912,法师纹章,转职纹章, +25法术加成,携带者获得【法师】特质/职业。  在击败时获得10法力值。,1010,1003,352,3,0,0,19,19,190,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41912.png
+41913,护卫纹章,转职纹章, +30护甲 +30魔法抗性,携带者获得【护卫】特质/职业。  获得相当于20%总护甲的物理加成和相当于20%总魔法抗性的法术加成。,1010,1005,353,3,0,0,19,19,191,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41913.png
+41914,编舞师纹章,转职纹章, +200生命上限 +1法力回复,携带者获得【编舞师】特质/职业，并根据其位于前2排还是后2排获得额外加成。  前排：提升25%治疗量和护盾值。  后排：20%攻击速度和额外移动速度。,0,0,354,3,0,0,19,19,192,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41914.png
+41916,主唱纹章,转职纹章, +200生命上限,携带者获得【主唱】特质/职业。  每过5秒，携带者的下次攻击会造成相当于其12%最大生命值的魔法伤害。,1010,1007,364,3,0,0,19,19,194,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41916.png
+41917,音乐制作人纹章,转职纹章, +25物理加成 +20护甲 +20魔法抗性,携带者获得【音乐制作人】特质/职业。  变为1个额外的【金曲制作人】。,1010,1001,358,3,0,0,19,19,195,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41917.png
+41918,主宰纹章,转职纹章, +250生命上限,携带者获得【主宰】特质/职业以及不可阻挡效果。  携带者每拥有1000最大生命值，就会获得5%伤害增幅。,0,0,357,3,0,0,19,19,196,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41918.png
+41919,经纪人纹章,转职纹章, +250生命上限 +2法力回复,携带者获得【经纪人】特质/职业。  在施放技能时，将携带者消耗法力值的20%提供给位于【聚光灯格】内的友军。,0,0,359,3,0,0,19,19,197,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41919.png
+41920,非主流纹章,转职纹章, +20%暴击率,携带者获得【非主流】特质/职业。  暴击有50%几率造成40%额外暴击伤害。,1010,1009,361,3,0,0,19,19,198,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41920.png
+41921,舞者纹章,转职纹章, +20护甲 +20魔法抗性 +15%攻击速度,携带者获得【舞者】特质/职业。根据目标的已损失生命值，造成最多40%的额外伤害。,1010,1006,362,3,0,0,19,19,199,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41921.png
+41922,迅击鼓手纹章,转职纹章, +20%攻击速度,携带者获得【迅击鼓手】特质/职业。  攻击造成12额外真实伤害。  伤害基于阶段数提升。,1010,1002,363,3,0,0,19,19,200,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41922.png
+41923,天才纹章,转职纹章, +150生命上限 +1法力回复,携带者获得【天才】特质/职业。  释放技能时，每消耗15法力值就会获得1%最大生命值。,1010,1004,366,3,0,0,19,19,200,https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/41923.png
